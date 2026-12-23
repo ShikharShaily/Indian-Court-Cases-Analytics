@@ -1,0 +1,701 @@
+act_id,act_name,cases,category,confidence
+17353,The Indian Penal Code,20945746,Penal Code Offences (IPC),high
+4759,Code of Criminal Procedure,8630668,Criminal Procedure & Bail,high
+10581,Motor Vehicles Act,3124278,Motor Vehicles & Accident Claims,high
+4747,Code of Civil Procedure,2679956,Civil Suits & Property (CPC),high
+4650,Civil Procedure Code,1746442,Civil Suits & Property (CPC),high
+11007,Negotiable Instruments Act,1740873,Cheque Bounce (Negotiable Instruments),high
+4069,CODE OF CIVIL PROCEDURE,1341937,Civil Suits & Property (CPC),high
+7416,I.P.C(Police),1227504,Penal Code Offences (IPC),high
+9846,MOTOR VEHICLES ACT,1079427,Motor Vehicles & Accident Claims,high
+10564,Motor Vehicle Act,1049607,Motor Vehicles & Accident Claims,high
+4074,"CODE OF CIVIL PROCEDURE, 1908 (HB)",990106,Civil Suits & Property (CPC),high
+7276,Hindu Marriage Act,909387,Family & Marriage,high
+6748,"GUJARAT (BOMBAY) PROHIBITION ACT, 1949",876446,"Prohibition, Excise & Gambling",high
+10809,"NEGOTIABLE INSTRUMENTS ACT, 1881",790884,Cheque Bounce (Negotiable Instruments),high
+10808,NEGOTIABLE INSTRUMENTS ACT,780690,Cheque Bounce (Negotiable Instruments),high
+9847,"MOTOR VEHICLES ACT, 1988",666677,Motor Vehicles & Accident Claims,high
+4763,CodeofCivilProcedure,584990,Civil Suits & Property (CPC),high
+13504,Prohibition Act (Maharashtra),473702,"Prohibition, Excise & Gambling",high
+10584,Motor Vehicles Act 1988,461580,Motor Vehicles & Accident Claims,high
+6260,Excise Act 1915,454158,"Prohibition, Excise & Gambling",high
+5985,Electricity Act,444454,"Electricity, Municipal & Utilities",high
+4073,"CODE OF CIVIL PROCEDURE, 1908",443171,Civil Suits & Property (CPC),high
+10598,MotorVehiclesAct,394394,Motor Vehicles & Accident Claims,high
+13071,"Police Act, 1960 (Kerala)",391025,Police & Public Order,high
+14451,Railways Act,386674,Railways & Transport Regulation,high
+16356,Specific Relief Act,370787,Civil Suits & Property (CPC),high
+11001,Negotiable Instrument Act,358348,Cheque Bounce (Negotiable Instruments),high
+2923,Arms Act,347492,Police & Public Order,high
+5989,Electricity Act 2003,328709,"Electricity, Municipal & Utilities",high
+4750,Code of Civil Procedure 1908,324682,Civil Suits & Property (CPC),high
+6252,Excise (Malt Liquors) Act,324649,"Prohibition, Excise & Gambling",high
+13058,Police Act,322201,Police & Public Order,high
+10565,Motor Vehicle Act  \,321319,Motor Vehicles & Accident Claims,high
+13707,Protection of Women from Domestic Violence Act,299460,Women & Child Protection,high
+3242,"BOMBAY PROHIBITION ACT, 1949",297821,"Prohibition, Excise & Gambling",high
+3672,Bombay Police Act,286332,Police & Public Order,high
+11009,Negotiable Instruments Act  \,281877,Cheque Bounce (Negotiable Instruments),high
+14294,REGISTRATION OF BIRTHS AND DEATHS ACT,280757,Civil Registration (Births & Deaths),high
+2476,Abkari Act,270342,"Prohibition, Excise & Gambling",high
+10872,Narcotic Drugs and Psychotropic Substances Act,255269,Narcotics & Drugs,high
+11012,Negotiable Instruments Act 1881,240837,Cheque Bounce (Negotiable Instruments),high
+4658,"Civil Procedure Code, 1908",240746,Civil Suits & Property (CPC),high
+19,.,212774,Other / Unclear,low
+9377,Land Acquisition Act,206829,"Land, Tenancy & Revenue",high
+5051,Cr. P.C.  \,203432,Criminal Procedure & Bail,high
+2301,ACT,195449,Other / Unclear,low
+3684,"Bombay Regulation Act,1827",183413,"Land, Tenancy & Revenue",medium
+2352,"ANDHRA PRADESH EXCISE ACT, 1968",177235,"Prohibition, Excise & Gambling",high
+5815,"ELECTRICITY ACT, 2003",168701,"Electricity, Municipal & Utilities",high
+17,---,162447,Other / Unclear,low
+9844,"MOTOR VEHICLE ACT, 1988",156785,Motor Vehicles & Accident Claims,high
+2483,Absorbed Areas (Laws) Act,153905,Other / Unclear,medium
+4663,Civil Procedure codes,152801,Civil Suits & Property (CPC),high
+14409,"Railway Act, 1989",152061,Railways & Transport Regulation,high
+9696,MAHARASHTRA PROHIBITION ACT,141534,"Prohibition, Excise & Gambling",high
+7928,Indian Succession Act,137266,Civil Suits & Property (CPC),medium
+7114,"HINDU MARRIAGE ACT, 1955",135456,Family & Marriage,high
+4161,CPC,132024,Civil Suits & Property (CPC),high
+2886,Arbitration and Conciliation Act,127925,Consumer & Commercial,high
+15436,"SPECIFIC RELIEF ACT, 1963",124033,Civil Suits & Property (CPC),high
+5050,Cr. P.C.,123772,Criminal Procedure & Bail,high
+6257,Excise Act  (Bihar),120523,"Prohibition, Excise & Gambling",high
+6250,Excise (Amendment )Act,120304,"Prohibition, Excise & Gambling",high
+7782,Indian Electricity Act,119261,"Electricity, Municipal & Utilities",high
+14,-,118169,Other / Unclear,high
+13804,Public Gambling Act 1867,117045,"Prohibition, Excise & Gambling",high
+7102,HINDU MARRIAGE ACT,114474,Family & Marriage,high
+3677,Bombay Prohibition Act 1949,113748,"Prohibition, Excise & Gambling",high
+6254,Excise (Spirits) Act,108215,"Prohibition, Excise & Gambling",high
+14134,"RAILWAYS ACT, 1989",106503,Railways & Transport Regulation,high
+13063,Police Act 2007,106349,Police & Public Order,high
+11023,NegotiableInstrumentsAct,104925,Cheque Bounce (Negotiable Instruments),high
+2446,ARBITRATION AND CONCILIATION ACT,104681,Consumer & Commercial,high
+17016,TamilNaduProhibitionAct,102357,"Prohibition, Excise & Gambling",high
+15782,Sec.,101806,Other / Unclear,high
+9890,MV Act,100284,Motor Vehicles & Accident Claims,high
+9533,Limitation Act,99522,Civil Suits & Property (CPC),medium
+8942,Karnataka Police Act,94658,Police & Public Order,high
+9667,M.p Excise Act 1915,93978,"Prohibition, Excise & Gambling",high
+7467,IMV ACT,93809,Motor Vehicles & Accident Claims,high
+4613,Civil Cases,93776,Civil Suits & Property (CPC),medium
+16869,TN PROHIBITION ACT,91534,"Prohibition, Excise & Gambling",high
+7286,Hindu Marriage Act 1956,88429,Family & Marriage,high
+7568,"INDUSTRIAL DISPUTES ACT, 1947",87588,Labour & Industrial,high
+13342,Prevention of Gambling Act (Maharashtra),85446,"Prohibition, Excise & Gambling",high
+8761,KP Act,85196,Police & Public Order,medium
+10749,N.D.P.S.Act,84616,Narcotics & Drugs,high
+2873,"Arbitration & Conciliation Act, 1996",80243,Consumer & Commercial,high
+8048,"Industrial Disputes Act,1947",78445,Labour & Industrial,high
+6743,"GUJARAT (BOMBAY) POLICE ACT, 1951",77290,Police & Public Order,high
+16534,SuitsValuationAct,75013,Civil Suits & Property (CPC),high
+13060,Police Act 1861,72899,Police & Public Order,high
+10734,N. I. Act,71406,Cheque Bounce (Negotiable Instruments),high
+7282,Hindu Marriage Act 1955,67976,Family & Marriage,high
+2926,Arms Act 1959,66767,Police & Public Order,high
+10766,NARCOTIC DRUGS AND PSYCHOTROPIC SUBSTANCES ACT,65255,Narcotics & Drugs,high
+10586,"Motor Vehicles Act, 1988",64313,Motor Vehicles & Accident Claims,high
+11405,OTHERS,64207,Other / Unclear,high
+11014,Negotiable Instruments Act \,63929,Cheque Bounce (Negotiable Instruments),high
+14295,"REGISTRATION OF BIRTHS AND DEATHS ACT, 1969",61423,Civil Registration (Births & Deaths),high
+9,(Non-Trading) Companies Act (Bihar),61278,Consumer & Commercial,high
+7346,HinduMarriageAct,61059,Family & Marriage,high
+5620,Domestic Violence,59798,Women & Child Protection,high
+25055,Under,59595,Other / Unclear,high
+6273,Excise act,59543,"Prohibition, Excise & Gambling",high
+22783,U/s,59379,Other / Unclear,high
+19759,U/S 13 3 of The Registartion of Birth and Death Act,57001,Civil Registration (Births & Deaths),high
+19894,U/S 138 of N.I Act,56916,Cheque Bounce (Negotiable Instruments),high
+8617,KARNATAKA POLICE ACT,56443,Police & Public Order,high
+7289,"Hindu Marriage Act, 1955",55969,Family & Marriage,high
+9296,"LAND ACQUISITION ACT, 1894",55317,"Land, Tenancy & Revenue",high
+2496,Acquired Territories (Merger) Act,54392,Other / Unclear,medium
+21363,U/Sec,54009,Other / Unclear,high
+5048,Cr. P. C.,53525,Criminal Procedure & Bail,high
+6461,"Family Courts Act, 1984",53452,Family & Marriage,high
+7115,"HINDU MARRIAGE ACT, 1955(CENTRAL)",53398,Family & Marriage,high
+14410,"Railway Act,1989",52996,Railways & Transport Regulation,high
+3193,"BIRTHS, DEATHS AND MARRIAGES REGISTRATION ACT, 1886",50674,Civil Registration (Births & Deaths),high
+12892,Payment and Settlement Systems Act,50535,Consumer & Commercial,high
+2672,All-India Council for Technical  Education Act,49350,Labour & Industrial,medium
+16770,"THE PROTECTION OF WOMEN FROM DOMESTIC VIOLENCE ACT, 2005",48552,Women & Child Protection,high
+12625,PREVENTION OF ILLICIT TRAFFIC IN NARCOTIC DRUGS AND PSYCHOTROPIC SUBSTANCES ACT,48054,Narcotics & Drugs,high
+13803,Public Gambling Act,46904,"Prohibition, Excise & Gambling",high
+14838,Recovery of Money,46760,Civil Suits & Property (CPC),medium
+10569,Motor Vehicle Act \,46653,Motor Vehicles & Accident Claims,high
+7278,Hindu Marriage Act  \,46609,Family & Marriage,high
+7622,IPC CRIMINAL \,46597,Penal Code Offences (IPC),high
+9889,MV ACT,46133,Motor Vehicles & Accident Claims,high
+5621,Domestic Violence Act,45342,Women & Child Protection,high
+7812,Indian Forest Act,44905,"Land, Tenancy & Revenue",medium
+6013,Electricity(Temporary)Control Act,44178,"Electricity, Municipal & Utilities",high
+11935,Order 7 Rule 1 of CPC,43923,Civil Suits & Property (CPC),high
+10876,Narcotic Drugs and Psychotropic Substances Act 1985\,43583,Narcotics & Drugs,high
+4655,Civil Procedure Code \,43481,Civil Suits & Property (CPC),high
+14455,Railways Act 1989\,43174,Railways & Transport Regulation,high
+14805,Ranbir Penal Code,42325,Penal Code Offences (IPC),high
+2967,Assam Excise Act,41906,"Prohibition, Excise & Gambling",high
+3570,"Bihar and Orissa Excise Rules, 1919",40889,"Prohibition, Excise & Gambling",high
+16357,Specific Relief Act 1963,40724,Civil Suits & Property (CPC),high
+13710,Protection of Women from Domestic Violence Act 2005,39992,Women & Child Protection,high
+6746,"GUJARAT (BOMBAY) PREVENTION OF GAMBLING ACT, 1887",39818,"Prohibition, Excise & Gambling",high
+18476,U/O 21 RULE 11 OF CPC,39747,Civil Suits & Property (CPC),high
+5813,ELECTRICITY ACT,39368,"Electricity, Municipal & Utilities",high
+2658,All,39274,Other / Unclear,high
+4624,Civil Defence Act,38458,Police & Public Order,medium
+4743,Code Of Civil Procedure,37816,Civil Suits & Property (CPC),high
+20009,U/S 166 OF MV ACT,37425,Motor Vehicles & Accident Claims,high
+7469,IMV Act,36346,Motor Vehicles & Accident Claims,high
+10559,Motor Transport Workers Act,36114,Labour & Industrial,high
+18879,U/O 7 RULE 1 AND 2 AND R/W SEC 26 OF CPC,35880,Civil Suits & Property (CPC),high
+5013,Court-feesAct,35523,"Tax, Customs & Court Fees",high
+12241,Other Law,35070,Other / Unclear,high
+2452,ARMS ACT,35023,Police & Public Order,high
+14405,Railway Act,34902,Railways & Transport Regulation,high
+4651,Civil Procedure Code 1908,34795,Civil Suits & Property (CPC),high
+14365,RPC,34610,Penal Code Offences (IPC),high
+8460,K.P. Act,34360,Police & Public Order,high
+6256,Excise Act,34218,"Prohibition, Excise & Gambling",high
+16320,Special Marriage Act,33685,Family & Marriage,high
+2254,"A.P. COURT-FEES AND SUITS VALUATION ACT, 1956",33417,"Tax, Customs & Court Fees",high
+2728,"Andhra Pradesh Legislative Council Act, 2005",32843,Civil Suits & Property (CPC),medium
+11895,Order 7 Rule 1 CPC,32685,Civil Suits & Property (CPC),high
+9321,"LIMITATION ACT, 1963",32331,Civil Suits & Property (CPC),high
+10088,Maharashtra Prevention of Gambling Act,32130,"Prohibition, Excise & Gambling",high
+10117,Maharashtra Rent Control Act,31973,"Land, Tenancy & Revenue",high
+7045,Guardians and Wards Act,31901,Family & Marriage,high
+24045,U/sec,31856,Other / Unclear,high
+2302,ACT / U/Sec.,31522,Other / Unclear,high
+8618,KARNATAKA POLICE ACT 1963,31424,Police & Public Order,high
+10429,Minimum Wages Act,30945,Labour & Industrial,high
+10680,Muslim Personal Law (Shariat) Application Act,30873,Family & Marriage,high
+8432,K P Act,30540,Police & Public Order,high
+9589,M M C ACT,30455,"Electricity, Municipal & Utilities",medium
+366,138 N.I.Act,30447,Cheque Bounce (Negotiable Instruments),high
+3651,Bombay Gambling Act,30141,"Prohibition, Excise & Gambling",high
+6181,Essential Commodities Act,29937,Consumer & Commercial,medium
+3603,Birth and Death Registration Act 1969,29436,Civil Registration (Births & Deaths),high
+10110,"Maharashtra Recognition of Trade Union And Prevention of Unfair Labour Practices Act, 1971",29384,Labour & Industrial,high
+12533,POLICE ACT,29242,Police & Public Order,high
+13890,Punjab Excise (Delhi Amendment) Act,29178,"Prohibition, Excise & Gambling",high
+3105,B. M. C. Act,29090,"Electricity, Municipal & Utilities",high
+5446,"Delhi Rent Control Act,1958",28200,"Land, Tenancy & Revenue",high
+21583,U/Sec.,28183,Other / Unclear,high
+9145,Kerala Police Act  \,28103,Police & Public Order,high
+2874,"Arbitration & Conciliation Act, 1996\",27919,Consumer & Commercial,high
+11298,ORDER 7 RULE 1 AND 2 OF CPC,27545,Civil Suits & Property (CPC),high
+10132,Maharashtra Village Panchayats Act,27355,"Electricity, Municipal & Utilities",high
+3835,C.G. Excise Act CRIMINAL \,27249,"Prohibition, Excise & Gambling",high
+5648,"Domestic Voilence Act, 2005",26996,Women & Child Protection,high
+15461,"SUCCESSION ACT,INDIAN  1925",26405,Civil Suits & Property (CPC),medium
+7888,Indian Police Act,25657,Police & Public Order,high
+2736,Andhra Pradesh and Mysore (Transfer of Territory) Act,25646,Civil Suits & Property (CPC),medium
+3887,C.P.C.- Interlocutory Order,25340,Civil Suits & Property (CPC),high
+13283,Prevention of Corruption Act,25169,Police & Public Order,medium
+7881,Indian Penal Cod IPC,25017,Penal Code Offences (IPC),high
+2878,Arbitration Act,24569,Consumer & Commercial,high
+11002,Negotiable Instrument Act (138) 1881,24328,Cheque Bounce (Negotiable Instruments),high
+8760,KP ACT,24146,Police & Public Order,high
+10670,Muslim Marriage Act,24100,Family & Marriage,high
+8047,"Industrial Disputes Act, 1947",24012,Labour & Industrial,high
+29451,under,23723,Other / Unclear,high
+13711,"Protection of Women from Domestic Violence Act, 2005",23317,Women & Child Protection,high
+6347,"FACTORIES ACT, 1948",23233,Labour & Industrial,high
+20002,U/S 166 MV Act,23210,Motor Vehicles & Accident Claims,high
+6439,Factories Act,23183,Labour & Industrial,high
+3833,C.G. Excise Act,22971,"Prohibition, Excise & Gambling",high
+9459,Lease and Rent Control Act,22903,"Land, Tenancy & Revenue",high
+17404,"The Legal Metrology Act, 2009",22870,Consumer & Commercial,high
+27999,cpc,22703,Civil Suits & Property (CPC),high
+10159,Maintenance Orders Enforcement Act,22630,Family & Marriage,medium
+11013,Negotiable Instruments Act 1988,22608,Cheque Bounce (Negotiable Instruments),high
+12714,"PROTECTION OF WOMEN FROM DOMESTIC VIOLENCE ACT, 2005 ALONG WITH RULES 2006",22459,Women & Child Protection,high
+22020,U/o,22058,Other / Unclear,high
+2674,All-India Institute of Medical Sciences Act,22050,Other / Unclear,medium
+2896,Arbitration applications U/S 9,22032,Consumer & Commercial,high
+2556,Advocates Act,22023,Other / Unclear,medium
+5084,Criminal Law Amendment Act,21928,Criminal Procedure & Bail,medium
+26081,Under Section,21469,Other / Unclear,high
+6459,Family Courts Act,21412,Family & Marriage,high
+6749,"GUJARAT (BOMBAY) PROVINCIAL MUNICIPAL CORPORATIONS ACT, 1949",21240,"Electricity, Municipal & Utilities",high
+2889,Arbitration and Conciliation Act 1996,21138,Consumer & Commercial,high
+14546,Rajasthan Excise Act,21056,"Prohibition, Excise & Gambling",high
+10171,Maintenance of Public Order Act,20918,Police & Public Order,high
+2,'',20887,Other / Unclear,high
+16669,THE HINDU MARRIAGE ACT 1955,20196,Family & Marriage,high
+3888,C.P.C.- Non-Interlocutory Order,20139,Civil Suits & Property (CPC),high
+16160,"Securitization and Reconstruction of Financial Assets and Enforcement of Security Interest Act, 2002",19535,Consumer & Commercial,high
+3883,C.P.C.,19481,Civil Suits & Property (CPC),high
+10587,"Motor Vehicles Rules, 1989 (Kerala)",19468,Motor Vehicles & Accident Claims,high
+2449,"ARBITRATION AND CONCILIATION ACT, 1996",19443,Consumer & Commercial,high
+12247,Others,19426,Other / Unclear,high
+10167,Maintenance and Welfare of Parents and Senior Citizens Act,19180,Family & Marriage,medium
+9379,Land Acquisition Act 1894,18988,"Land, Tenancy & Revenue",high
+12735,"PUBLIC GAMBLING ACT, 1867 [SECTION 1  18]",18970,"Prohibition, Excise & Gambling",high
+25922,Under Sec.,18767,Other / Unclear,high
+6726,"GUARDIANS AND WARDS ACT, 1890",18712,Family & Marriage,high
+2677,All-India Services Act,18564,Other / Unclear,medium
+6248,Excise (Amaendment)Act (Bihar and Orissa),18473,"Prohibition, Excise & Gambling",high
+1153,34 POLICE ACT,18456,Police & Public Order,high
+2219,98 KP Act,18300,Police & Public Order,high
+10316,Mental Health Act,18245,Other / Unclear,medium
+11004,Negotiable Instrument Act 1881,18175,Cheque Bounce (Negotiable Instruments),high
+8852,Karnataka Excise Act,18161,"Prohibition, Excise & Gambling",high
+14839,Recovery of Money  \,18094,Civil Suits & Property (CPC),medium
+19257,U/O. 21 RULE 11 OF CPC,17936,Civil Suits & Property (CPC),high
+27398,VII rule 1 and 2 of CPC,17853,Civil Suits & Property (CPC),high
+9893,"MV Act, 1988",17845,Motor Vehicles & Accident Claims,high
+23037,U/s 166 of M.V.Act,17765,Motor Vehicles & Accident Claims,high
+19899,U/S 13@3 of Registration of Births and Deaths Act,17734,Civil Registration (Births & Deaths),high
+27621,Weight & Measurement Act 1985,17521,Consumer & Commercial,high
+11403,OTHER,17466,Other / Unclear,high
+629,185 M.V.ACT,17434,Motor Vehicles & Accident Claims,high
+10552,"Motor Accidents Claims Tribunal Rules, 1977 (Kerala)",17046,Motor Vehicles & Accident Claims,high
+13706,Protection of Women from Domestic Violence ACT,17006,Women & Child Protection,high
+3786,"Buildings (Lease and Rent Control) Act, 1965 (Kerala)",16966,"Land, Tenancy & Revenue",high
+4027,CIVIL PROCEDURE CODE,16964,Civil Suits & Property (CPC),high
+5990,Electricity Act \,16929,"Electricity, Municipal & Utilities",high
+7130,HINDU SUCCESSION ACT,16843,Family & Marriage,high
+267,13 of 3 Birth and Death,16611,Civil Registration (Births & Deaths),high
+16671,"THE HINDU MARRIAGE ACT, 1955",16548,Family & Marriage,high
+7288,Hindu Marriage Act \,16540,Family & Marriage,high
+12950,Permanent Injuction,16495,Other / Unclear,high
+6877,"Gaming Act, 1960 (Kerala)",16485,"Prohibition, Excise & Gambling",high
+26057,Under Sec.166 of M.V. Act 1988 R/w MV Amendment Act 1994,16348,Motor Vehicles & Accident Claims,high
+2477,Abkari Act  \,16219,"Prohibition, Excise & Gambling",high
+7733,Indian Arms Act,16218,Police & Public Order,high
+14883,Registration of Births and Deaths Act,16187,Civil Registration (Births & Deaths),high
+71,1.Code of Civil Procedure,16163,Civil Suits & Property (CPC),high
+6725,GUARDIANS AND WARDS ACT,16158,Family & Marriage,high
+11412,Oaths Act,15984,"Tax, Customs & Court Fees",medium
+367,138 N.I.Act.,15968,Cheque Bounce (Negotiable Instruments),high
+3564,Bihar and Orissa Excise Act,15938,"Prohibition, Excise & Gambling",high
+2450,"ARBITRATION AND CONCILIATION ACT, 1996 ALONG WITH SCHEME, 1996",15903,Consumer & Commercial,high
+8399,Juvenile Justice (Care and Protection of Children) Act,15845,Women & Child Protection,high
+20021,U/S 166 of the Motor Vehicle Act 1989,15663,Motor Vehicles & Accident Claims,high
+3234,"BOMBAY POLICE ACT, 1951",15569,Police & Public Order,high
+7611,IPC - INDIAN PENAL CODE,15530,Penal Code Offences (IPC),high
+3834,C.G. Excise Act CRIMINAL,15512,"Prohibition, Excise & Gambling",high
+10875,Narcotic Drugs and Psychotropic Substances Act 1985,15299,Narcotics & Drugs,high
+8043,Industrial Disputes Act,15197,Labour & Industrial,high
+14937,Rent Recovery Act,15126,"Land, Tenancy & Revenue",high
+4622,"Civil Courts Act, Svt. 1977 (1920 A.D.)",15103,Civil Suits & Property (CPC),medium
+6887,Gangster Act,15066,Police & Public Order,high
+18177,"U.P. EXCISE ACT, 1910",14888,"Prohibition, Excise & Gambling",high
+7769,Indian Divorce Act  \,14808,Family & Marriage,high
+16061,"Section 138 of Negotiable Instruments Act, 1881",14753,Cheque Bounce (Negotiable Instruments),high
+16936,Tamil Nadu City Police Act,14674,Police & Public Order,high
+369,138 NI ACT,14435,Cheque Bounce (Negotiable Instruments),high
+7626,IPC(Indian Penal Code),14376,Penal Code Offences (IPC),high
+8486,KARANATAKA POLICE ACT,14297,Police & Public Order,high
+13310,Prevention of Cruelty to Animals Act,14289,Other / Unclear,medium
+11307,ORDER 7 RULE 1 OF CPC,14280,Civil Suits & Property (CPC),high
+18892,U/O 7 RULE 1 OF CPC,14113,Civil Suits & Property (CPC),high
+9615,M.C.S. Act 1960,14104,"Land, Tenancy & Revenue",medium
+4214,Calcutta High Court (Jurisdictional Limits) Act,14071,Civil Suits & Property (CPC),medium
+2334,ALL,14008,Other / Unclear,high
+360,138 N. I. Act,14002,Cheque Bounce (Negotiable Instruments),high
+19707,U/S 13 (3)  of Birth and Death Act 1969,13989,Civil Registration (Births & Deaths),high
+12724,"PROVINCIAL INSOLVENCY ACT, 1920",13923,Consumer & Commercial,medium
+7487,INDIAN DIVORCE ACT,13873,Family & Marriage,high
+10582,Motor Vehicles Act (M.V. Act),13869,Motor Vehicles & Accident Claims,high
+11614,Order 21 Rule 11 of CPC,13868,Civil Suits & Property (CPC),high
+6629,Forest (Conservation) Act,13703,"Land, Tenancy & Revenue",medium
+22563,U/o VII Rule 1 of CPC,13667,Civil Suits & Property (CPC),high
+10800,NDPS Act,13569,Narcotics & Drugs,high
+5056,"CrPC - Code of Criminal Procedure, 1973",13432,Criminal Procedure & Bail,high
+5690,Dowry Prohibition Act,13422,Women & Child Protection,high
+5822,"EMPLOYEES COMPENSATION ACT, 1923",13406,Labour & Industrial,high
+7035,"Guardian and Wards Act, 1890\",13223,Family & Marriage,high
+2227,A c t  / U/Sec.,13136,Other / Unclear,high
+7512,INDIAN MOTOR VEHICLE ACT 1988,13062,Motor Vehicles & Accident Claims,high
+18536,U/O 21 Rule 11 of CPC,13022,Civil Suits & Property (CPC),high
+7511,INDIAN MOTOR VEHICLE ACT,12999,Motor Vehicles & Accident Claims,high
+256,13 Sub 3 of Birth and Death Registration Act 1969,12897,Civil Registration (Births & Deaths),high
+12983,Petition U/o 21 Rule 11 of CPC,12810,Civil Suits & Property (CPC),high
+14436,Railway Protection Force Act,12751,Railways & Transport Regulation,high
+20,..,12726,Other / Unclear,high
+6863,Gambling Act,12710,"Prohibition, Excise & Gambling",high
+10122,Maharashtra Shops and Establishments Act,12706,Labour & Industrial,high
+5406,"Delhi Excise Act, Consumer Liquor at Public Place and Create Noise 33",12702,"Prohibition, Excise & Gambling",high
+560,166 of MV ACT,12582,Motor Vehicles & Accident Claims,high
+11147,ORDER,12566,Other / Unclear,high
+14586,Rajasthan Muncipal Act 2009,12565,"Electricity, Municipal & Utilities",high
+6752,"GUJARAT (BOMBAY) SHOPS AND ESTABLISHMENTS ACT, 1948",12564,Labour & Industrial,high
+13693,"Protection of River Banks and Regulation of Removal of Sand Act, 2001 (Kerala)",12493,"Land, Tenancy & Revenue",medium
+12382,"PAYMENT OF WAGES ACT,1936",12421,Labour & Industrial,high
+7814,Indian Forest Act 1927,12413,"Land, Tenancy & Revenue",medium
+3238,"BOMBAY PREVENTION OF GAMBLING ACT, 1887",12375,"Prohibition, Excise & Gambling",high
+27926,act,12244,Other / Unclear,high
+10114,"Maharashtra Recognition of Trade Union and Prevention of Unfair Labour Practices Act, 1971.",12129,Labour & Industrial,high
+2113,92 F KP ACT.,12090,Police & Public Order,medium
+9260,Kolkata Municipal Corporation Act 1980,12069,"Electricity, Municipal & Utilities",high
+10547,Moter Vehicles Act,12058,Motor Vehicles & Accident Claims,high
+12814,Partition Act,11954,Civil Suits & Property (CPC),high
+3696,Bombay Shop & Estt.Act.1948,11936,Labour & Industrial,high
+361,138 N. I. Act.,11921,Cheque Bounce (Negotiable Instruments),high
+4619,Civil Courts Act 1958,11910,Civil Suits & Property (CPC),high
+10765,"NARCOTIC DRUGS & PSYCHOTROPIC SUBSTANCES ACT, 1985",11900,Narcotics & Drugs,high
+7929,Indian Succession Act 1925,11864,Family & Marriage,medium
+9144,Kerala Police Act,11650,Police & Public Order,high
+4918,Contract Labour (Regulation and Abolition) Act,11473,Labour & Industrial,high
+17557,The Public Gambling Act,11391,"Prohibition, Excise & Gambling",high
+10022,Maharashtra Co.Operative Soct.Act 1988,11326,Civil Suits & Property (CPC),medium
+16840,"TN CITY POLICE ACT, 1888",11206,Police & Public Order,high
+1,',11160,Other / Unclear,high
+2276,A.P.P.AMENDMENT ACT 1997,11134,Other / Unclear,medium
+27073,Under section 13 class 3 r/w 10 class 3,11124,Other / Unclear,high
+18384,U/O,11001,Other / Unclear,high
+8464,K.P.Act.,10946,Police & Public Order,medium
+2354,"ANDHRA PRADESH GAMING ACT, 1974",10945,"Prohibition, Excise & Gambling",high
+13056,Police (Incitement to Disaffection) Act,10919,Police & Public Order,high
+4306,Central Excise Act,10878,"Tax, Customs & Court Fees",high
+28241,order 7 rule 1 of CPC,10863,Civil Suits & Property (CPC),high
+2074,92  O and R KP ACT,10850,Police & Public Order,medium
+3601,Birth and Death Registration Act,10793,Civil Registration (Births & Deaths),high
+10380,Mines Act,10783,Labour & Industrial,high
+6355,"FAMILY COURTS ACT, 1984",10756,Family & Marriage,high
+18883,U/O 7 RULE 1 AND 2 OF CPC,10749,Civil Suits & Property (CPC),high
+16359,Specific Relief Act 1963\,10598,Civil Suits & Property (CPC),high
+4700,Co-operative Societies Act,10510,Civil Suits & Property (CPC),medium
+9843,MOTOR VEHICLE ACT 1989,10441,Motor Vehicles & Accident Claims,high
+4605,Civil,10441,Civil Suits & Property (CPC),low
+9776,"MINIMUM WAGES ACT, 1948",10423,Labour & Industrial,high
+9599,M V Act,10378,Motor Vehicles & Accident Claims,high
+8712,KERALA POLICE ACT 1960,10307,Police & Public Order,high
+24525,UNDER ORDER 7 RULE 1 CPC,10256,Civil Suits & Property (CPC),high
+25260,Under Order 21 Rule 2 of CPC,10189,Civil Suits & Property (CPC),high
+2127,92 KP ACT,10143,Police & Public Order,high
+2540,Administrators-General Act,10107,Civil Suits & Property (CPC),medium
+11480,Offence,10095,Other / Unclear,low
+2504,Act,10086,Other / Unclear,low
+7027,Guardian Wards Act,10080,Family & Marriage,high
+27361,Uttarakhand police act,10079,Police & Public Order,high
+9458,Lease And Rent Control Act 1965,10014,"Land, Tenancy & Revenue",high
+27320,"Uttar Pradesh Nagar nigam Act, 1959",9997,"Electricity, Municipal & Utilities",high
+14419,Railway Property (Unlawful Possession) Act,9962,Railways & Transport Regulation,high
+16782,"THE RAILWAY PROPERTY (UNLAWFUL POSSESSION) ACT, 1966",9951,Railways & Transport Regulation,high
+15099,S 13 OF KB AND DR ACT,9951,Other / Unclear,medium
+4569,Cine-Workers Welfare Fund Act,9934,Labour & Industrial,high
+8102,"Information Technology Act, 2000",9920,Consumer & Commercial,medium
+7255,Hindu Adoptions and Maintenance Act,9911,Family & Marriage,high
+28312,prohibition of Excise amendment act  (Bihar),9867,"Prohibition, Excise & Gambling",high
+8462,K.P.ACT,9857,Police & Public Order,medium
+10635,Municipal Corporation Act 1956,9825,"Electricity, Municipal & Utilities",high
+9378,Land Acquisition Act  \,9825,"Land, Tenancy & Revenue",high
+6353,FAMILY COURTS ACT,9793,Family & Marriage,high
+7994,IndianDivorceAct,9768,Family & Marriage,high
+15435,SPECIFIC RELIEF ACT,9720,Civil Suits & Property (CPC),high
+10648,Municipal Taxation Act,9682,"Electricity, Municipal & Utilities",medium
+14961,Representation of the People Act,9546,Other / Unclear,medium
+27855,"Workmens Compensation Act, 1923.",9529,Labour & Industrial,high
+11909,Order 7 Rule 1 and 2 CPC,9489,Civil Suits & Property (CPC),high
+5993,"Electricity Act, 2003 The",9473,"Electricity, Municipal & Utilities",high
+8034,Industrial Dispute Act,9456,Labour & Industrial,high
+7610,IPC  Indian Penal Code,9453,Penal Code Offences (IPC),high
+6788,"GUJARAT INDUSTRIAL RELATION ACT, 1946",9411,Labour & Industrial,high
+5947,East-Punjab Urban Rent Restriction (Extension to Chandigarh)  Act,9372,"Land, Tenancy & Revenue",high
+16070,Section 166 of Motor Vehicle Act 1989,9286,Motor Vehicles & Accident Claims,high
+9658,M.V. Act,9254,Motor Vehicles & Accident Claims,high
+13599,Protection of Children From Sexual Offences Act,9233,Women & Child Protection,high
+376,138 OF NI ACT,9208,Cheque Bounce (Negotiable Instruments),high
+930,2Motor Vehicles Act,9077,Motor Vehicles & Accident Claims,high
+3848,C.G. Motor Vehicle Act,9069,Motor Vehicles & Accident Claims,high
+3819,C P C,9066,Civil Suits & Property (CPC),high
+19468,U/S,9050,Other / Unclear,high
+7768,Indian Divorce Act,9048,Family & Marriage,high
+4689,CivilDefenceAct,9033,Police & Public Order,medium
+17359,The Indian Succession Act 1925,9032,Civil Suits & Property (CPC),high
+16008,Sec151 CPC,8964,Civil Suits & Property (CPC),high
+8246,JDA Act,8951,"Land, Tenancy & Revenue",medium
+1843,60 Police Act,8939,Police & Public Order,high
+5999,"Electricity Control  Order, State(Bihar)",8900,"Electricity, Municipal & Utilities",high
+5565,Dissolution of Muslim Marriages Act,8886,Family & Marriage,high
+11157,ORDER 19 RULE 13 OF CPC,8877,Civil Suits & Property (CPC),high
+9888,MV - Motor Vehicles Act,8859,Motor Vehicles & Accident Claims,high
+5942,East Punjab Urban Rent Restriction Act,8845,"Land, Tenancy & Revenue",high
+16529,Suits Valuation Act,8844,Civil Suits & Property (CPC),high
+2515,Actquaries Act,8780,Consumer & Commercial,low
+5113,Criminal Rules of Practice (Kerala),8738,Criminal Procedure & Bail,high
+15526,Scheduled Castes and the Scheduled Tribes (Prevention of  Atrocities) Act,8737,Women & Child Protection,high
+8458,K.P Act,8734,Police & Public Order,medium
+1899,7 rule 1 and 2 CPC,8690,Civil Suits & Property (CPC),high
+13339,Prevention of Food Adultration Act,8646,Consumer & Commercial,medium
+5898,EXCISE ACT,8624,"Prohibition, Excise & Gambling",high
+4557,Cigarettes/TobaccoProductsAct,8487,Consumer & Commercial,medium
+8411,Juvenile Justice Act,8483,Women & Child Protection,high
+9659,M.V. Act.,8468,Motor Vehicles & Accident Claims,high
+19388,U/Order,8451,Other / Unclear,high
+230,13 CLASS 3 BIRTH AND DEATH ACT,8427,Civil Registration (Births & Deaths),high
+4071,CODE OF CIVIL PROCEDURE 1908,8423,Civil Suits & Property (CPC),high
+10758,N.I.ACT,8419,Cheque Bounce (Negotiable Instruments),high
+8459,K.P. ACT,8362,Police & Public Order,medium
+3184,BIRTH AND DEATH ACT,8247,Civil Registration (Births & Deaths),high
+6611,Foreigners Act,8200,Police & Public Order,medium
+12921,Payment of Wages Act,8151,Labour & Industrial,high
+8527,KARNATAKA EXCISE ACT,8136,"Prohibition, Excise & Gambling",high
+7735,Indian Arms Act 1959,8129,Police & Public Order,high
+7116,"HINDU MARRIAGE ACT, 1955(Central)",8097,Family & Marriage,high
+14453,Railways Act 1989,7994,Railways & Transport Regulation,high
+5008,Court-fees (Delhi Amendment) Act,7907,"Tax, Customs & Court Fees",high
+4006,CIGARETTE AND OTHER TOBACCO PRODUCTS ACTS 2003,7886,Consumer & Commercial,medium
+5734,Drugs and Cosmetics Act,7886,Consumer & Commercial,medium
+10501,Mogul Line Limited (Acquisition of Shares) Act,7813,Consumer & Commercial,medium
+24765,UNDER SECTION 166 OF MVA 1989,7810,Motor Vehicles & Accident Claims,high
+28624,u/o.VII RULE 1 OF CPC,7798,Civil Suits & Property (CPC),high
+3881,C.P.C,7740,Civil Suits & Property (CPC),high
+27979,civil procedure code,7721,Civil Suits & Property (CPC),high
+25864,Under Sec 438 of Cr PC Anticipatory Bail,7704,Criminal Procedure & Bail,high
+8431,K P ACT,7670,Police & Public Order,medium
+3607,Births,7626,Civil Registration (Births & Deaths),high
+13699,Protection of Women From Domestic Violence Act,7623,Women & Child Protection,high
+370,138 NI Act,7570,Cheque Bounce (Negotiable Instruments),high
+4845,Company Act,7557,Consumer & Commercial,high
+12914,"Payment of Gratuity Act, 1972.",7545,Labour & Industrial,high
+2775,Anti Corruption Laws (Amendment) Act,7503,"Tax, Customs & Court Fees",medium
+3596,Birth and Death Act,7491,Civil Registration (Births & Deaths),high
+7902,Indian Railway Board Act,7486,Railways & Transport Regulation,high
+10815,NI ACT,7459,Cheque Bounce (Negotiable Instruments),high
+12369,"PAYMENT AND SETTLEMENT ACT, 2007",7439,Consumer & Commercial,high
+5581,Divorce Act,7380,Family & Marriage,high
+17171,"The Chhattisgarh Excise (Amendment) Act, 2002",7364,"Prohibition, Excise & Gambling",high
+16885,TNCF,7284,"Tax, Customs & Court Fees",low
+13817,Public Premises (Eviction of Unauthorised Occupants) Act,7274,Civil Suits & Property (CPC),medium
+10109,Maharashtra Recognition of Trade Union And Prevention of Unfair Labour Practices Act 1971,7258,Labour & Industrial,high
+4241,Cantonments Act,7242,"Electricity, Municipal & Utilities",medium
+9676,MACT(Regular) \,7230,Motor Vehicles & Accident Claims,high
+9994,"Maha.Recognition Trade Union & Prevention Of Unfair Labour Practice Act,1971",7182,Labour & Industrial,high
+3451,"Bihar Excise Amendment Act, 2016",7172,"Prohibition, Excise & Gambling",high
+19896,U/S 138 of N.I. Act,7171,Cheque Bounce (Negotiable Instruments),high
+8265,JUVENILE JUSTICE (CARE AND PROTECTION OF CHILDREN) ACT,7168,Women & Child Protection,high
+192,13   3  of Karnataka Reg. Birth and Death Act 1969,7159,Civil Registration (Births & Deaths),high
+5914,EXICISE ACT,7097,"Prohibition, Excise & Gambling",high
+26278,Under Section 138 of N.I. Act,7088,Cheque Bounce (Negotiable Instruments),high
+10430,Minimum Wages Act  \,7087,Labour & Industrial,high
+3598,Birth and Death Act 1969,7005,Civil Registration (Births & Deaths),high
+3233,BOMBAY POLICE (GUJARAT AMENDMENT AND VALIDATION) ACT,6981,Police & Public Order,high
+26980,Under sec 13(3) registration of Births and Deaths Act,6967,Civil Registration (Births & Deaths),high
+29666,under section,6950,Other / Unclear,high
+4973,Copyright Act,6898,Consumer & Commercial,high
+13756,ProtectionofWomenfromDomesticViolenceAct,6885,Women & Child Protection,high
+10806,NEGOTIABLE  INSTRUMENT ACT,6878,Cheque Bounce (Negotiable Instruments),high
+14768,Rajasthan municipal act,6868,"Electricity, Municipal & Utilities",high
+6880,Ganges Tolls,6867,Railways & Transport Regulation,low
+9294,LAND ACQUISITION ACT,6745,"Land, Tenancy & Revenue",high
+3896,C.mis 438 of crpc Anticipatary,6730,Criminal Procedure & Bail,high
+22095,U/o 21 Rule 11 of CPC,6689,Civil Suits & Property (CPC),high
+22428,U/o 7 Rule 1 of CPC,6648,Civil Suits & Property (CPC),high
+2252,"A.P. BUILDINGS (LEASE, RENT AND EVICTION) CONTROL ACT, 1960",6644,"Land, Tenancy & Revenue",high
+2872,Arbitration & Conciliation Act 1996,6638,Consumer & Commercial,high
+6443,FactoriesAct,6637,Labour & Industrial,high
+4118,"CONTRACT ACT, 1872",6636,Consumer & Commercial,high
+14997,Return of Property,6633,Other / Unclear,high
+12894,"Payment and Settlement Systems Act, 2007",6623,Consumer & Commercial,high
+4162,CPC - Code of Civil Procedure,6622,Civil Suits & Property (CPC),high
+252,13 RPGO,6613,Other / Unclear,low
+10399,Mines and Minerals (Development and Regulation ) Act,6606,"Land, Tenancy & Revenue",medium
+13494,Procedure Code  \,6571,Criminal Procedure & Bail,medium
+5313,DRUGS AND COSMETICS ACT,6558,Narcotics & Drugs,high
+26118,Under Section 10(1)(ix) of Indian Divorce Act,6543,Family & Marriage,high
+15582,Sec 13 3 of RBD Act,6542,Civil Registration (Births & Deaths),high
+14880,Registration of Birth and Death Act 1969,6519,Civil Registration (Births & Deaths),high
+20007,U/S 166 OF M V ACT 1988,6490,Motor Vehicles & Accident Claims,high
+14832,Recovery of Debts Due to Banks and Financial Institutions  Act,6452,Consumer & Commercial,high
+10693,Muslim Women (Protection of Rights on Divorce) Act,6423,Family & Marriage,high
+842,25 Arms Act,6395,Police & Public Order,high
+7645,Identification of Prisoners Act,6386,Criminal Procedure & Bail,high
+4830,Companies Act,6377,Consumer & Commercial,high
+18938,U/O 7 Rule 1 of CPC,6355,Civil Suits & Property (CPC),high
+557,166 of M V Act,6348,Motor Vehicles & Accident Claims,high
+27040,Under sec. 92 o R KP Act,6334,Police & Public Order,medium
+9293,"LAND ACQUISITION (A.P. AMENDMENT) ACT, 1953",6310,"Land, Tenancy & Revenue",high
+3186,BIRTH AND DEATH ACT SEC.10 AND 13 OF 3,6304,Civil Registration (Births & Deaths),high
+14254,RAJASTHAN PUBLIC GAMBLING ORDINANCE 1949,6299,"Prohibition, Excise & Gambling",high
+19756,U/S 13 3 OF B/D ACT,6271,Other / Unclear,medium
+25002,"UTTAR PRADESH GANGSTERS AND ANTI-SOCIAL ACTIVITIES (PREVENTION) ACT, 1986",6258,Police & Public Order,high
+364,138 N.I. Act,6255,Cheque Bounce (Negotiable Instruments),high
+5120,Criminal.Misc,6215,Criminal Procedure & Bail,high
+14286,"RECOVERY OF DEBTS DUE TO BANKS AND FINANCIAL INSTITUTIONS ACT, 1993",6189,Consumer & Commercial,high
+5271,DOMESTIC VIOLENCE ACT 2005,6186,Women & Child Protection,high
+7873,Indian Partnership Act,6186,Consumer & Commercial,high
+8096,Information Technology Act,6168,Consumer & Commercial,high
+2134,92 O AND R KP ACT,6155,Police & Public Order,medium
+10883,"Narcotic Drugs and Psychotropic Substances(Execution of Bond by Convicts or Addicts) Rules,1985",6146,Narcotics & Drugs,high
+3998,"CHIT FUNDS ACT, 1982",6144,Consumer & Commercial,high
+6537,"Food Safety and Standards Act,2006",6143,Consumer & Commercial,high
+9655,M.V.  Motor Vehicle  Act,6123,Motor Vehicles & Accident Claims,high
+26963,Under sec,6098,Other / Unclear,high
+2295,ABKARI ACT,6089,"Prohibition, Excise & Gambling",high
+2444,"ARBITRATION ACT, 1940",6071,Consumer & Commercial,high
+2875,"Arbitration & Conciliation Act,1996",6003,Consumer & Commercial,high
+14197,RAJASTHAN MOTOR VEHICLES RULES 1990,5976,Motor Vehicles & Accident Claims,high
+5045,Cr. P . C,5969,Criminal Procedure & Bail,high
+4152,"COURT FEES ACT, 1870",5963,"Tax, Customs & Court Fees",high
+7313,Hindu Minority and Guardianship Act,5889,Family & Marriage,high
+24528,UNDER ORDER 7 RULE 1 OF CPC,5883,Civil Suits & Property (CPC),high
+11607,Order 21 Rule 11 CPC,5872,Civil Suits & Property (CPC),high
+5366,Declaration and Mandatory Injuction,5848,Other / Unclear,high
+14124,RAILWAY ACT,5845,Railways & Transport Regulation,high
+6285,Exice Act,5839,"Prohibition, Excise & Gambling",high
+10431,Minimum Wages Act 1948,5786,Labour & Industrial,high
+17954,U Order 7 Rule Of 1 and 2 CPC,5781,Civil Suits & Property (CPC),high
+18487,U/O 21 RULE 22 R/W SEC 151 OF CPC,5780,Civil Suits & Property (CPC),high
+7530,INDIAN RAILWAY ACT,5777,Railways & Transport Regulation,high
+6264,Excise Act U.P.,5716,"Prohibition, Excise & Gambling",high
+3775,Building and Other Construction Workers (Regulation of  Employment and Conditions of  Service) Act,5711,Labour & Industrial,high
+6179,Essential Commodities (Special Provisions) Act,5710,Consumer & Commercial,high
+3408,Bihar & Orissa Excise Act,5694,"Prohibition, Excise & Gambling",high
+638,185 MV Act,5679,Motor Vehicles & Accident Claims,high
+261,13 clause 3 OF Birth and Death Act.,5673,Civil Registration (Births & Deaths),high
+12951,Permanent Injuction  \,5626,Other / Unclear,high
+10890,NarcoticDrugsandPsychotropicSubstancesAct,5619,Narcotics & Drugs,high
+3450,Bihar Excise Amendment Act 2016,5612,"Prohibition, Excise & Gambling",high
+9674,MACT(Mortor Acc.Claim Tribunal)\,5597,Motor Vehicles & Accident Claims,high
+13774,Provincial Municipal Corporations Act (Maharashtra),5594,"Electricity, Municipal & Utilities",high
+18880,U/O 7 RULE 1 AND 2 CPC,5592,Other / Unclear,high
+218,13 3 B  and  D Act,5580,Other / Unclear,medium
+4652,Civil Procedure Code Act,5547,Civil Suits & Property (CPC),high
+11303,ORDER 7 RULE 1 CPC,5538,Civil Suits & Property (CPC),high
+2901,ArbitrationandConciliationAct,5534,Consumer & Commercial,high
+6236,Examination Act,5529,Other / Unclear,medium
+7325,Hindu Succession Act,5517,Family & Marriage,high
+13320,Prevention of Damage to Public Property Act,5513,Police & Public Order,high
+11185,ORDER 21 RULE 11 OF CPC,5510,Civil Suits & Property (CPC),high
+13107,Portuguese Act,5494,Other / Unclear,low
+10177,MaintenanceOrdersEnforcementAct,5483,Family & Marriage,high
+2530,Administrative Tribunal (Amendment) Act,5463,"Tax, Customs & Court Fees",medium
+13859,Public gambling act,5459,"Prohibition, Excise & Gambling",high
+28200,order 21 rule 11 of cpc,5445,Civil Suits & Property (CPC),high
+22976,U/s 138 of NI Act,5417,Cheque Bounce (Negotiable Instruments),high
+14893,RegistrationofBirthsandDeathsAct,5394,Civil Registration (Births & Deaths),high
+4684,Civil procedure Code,5387,Civil Suits & Property (CPC),high
+9372,Land Acquisition (Amendment and Validation) Act,5371,"Land, Tenancy & Revenue",high
+25695,Under Order.,5349,Other / Unclear,high
+14354,RNGET Act 1989,5332,Other / Unclear,medium
+2887,Arbitration and Conciliation Act 1940,5326,Consumer & Commercial,high
+15411,"SICK INDUSTRIAL COMPANIES (SPECIAL PROVISIONS) ACT, 1985",5317,Labour & Industrial,high
+21018,U/S 92 O and R  KP ACT,5284,Other / Unclear,medium
+15527,Scheduled Castes and the Scheduled Tribes (Prevention of  Atrocities) Act 1989,5280,Women & Child Protection,high
+7857,Indian Motor Vehicles Act,5269,Motor Vehicles & Accident Claims,high
+15427,SPECIAL MARRIAGE ACT,5262,Family & Marriage,high
+7890,Indian Ports Act,5258,Railways & Transport Regulation,medium
+9452,Laws Local Extent Act,5235,Other / Unclear,medium
+3563,Bihar and Odisha Excise Act,5233,"Prohibition, Excise & Gambling",high
+6277,Execution Act 1990,5226,Civil Suits & Property (CPC),medium
+16170,Seeds Act,5223,Other / Unclear,medium
+28242,order 7 rule 1 of cpc,5216,Civil Suits & Property (CPC),high
+17548,The Protection of Women From Domestic Violence Act 2005 2005,5201,Women & Child Protection,high
+6052,"Employees Compensation Act, 1923.",5195,Labour & Industrial,high
+8114,Injuctions-Both Permanent and Mandatory,5188,Other / Unclear,high
+16208,"Shops and Commercial Establishment Rules, 1961 (Kerala)",5186,Labour & Industrial,high
+6883,Gangester Act,5186,Police & Public Order,high
+6315,Explosive Substances Act,5160,Police & Public Order,high
+5105,Criminal Procedure Code (Cr.PC),5158,Criminal Procedure & Bail,high
+6276,Execution,5150,Other / Unclear,high
+14862,Regional and town Planning Act (Maharashtra),5142,"Electricity, Municipal & Utilities",medium
+3592,"Birth & Death Registration Act,1969",5134,Civil Registration (Births & Deaths),high
+4332,Central Provinces Court of Wards Act,5113,"Land, Tenancy & Revenue",medium
+7096,HINDU ADOPTIONS AND MAINTENANCE ACT,5110,Family & Marriage,high
+10820,NI Act,5104,Cheque Bounce (Negotiable Instruments),high
+26978,Under sec 13 of 3 of births and death registration act,5103,Civil Registration (Births & Deaths),high
+4315,Central Excises Act,5099,"Tax, Customs & Court Fees",high
+27769,Wild Life Protection Act,5085,Other / Unclear,medium
+6241,Exchange of Prisoners Act,5073,Other / Unclear,medium
+5022,Cow Slaughter Act,5071,Police & Public Order,medium
+14879,Registration of Birth and Death Act,5059,Civil Registration (Births & Deaths),high
+5442,Delhi Public Gambling Act 1955,5047,"Prohibition, Excise & Gambling",high
+11617,Order 21 Rule 11 of the CPC,5042,Civil Suits & Property (CPC),high
+8463,K.P.Act,5034,Police & Public Order,medium
+9972,"Mah.Municipal Council,Nagar Panchayat & Industrial Township Act,1965",5013,"Electricity, Municipal & Utilities",high
+8266,"JUVENILE JUSTICE (CARE AND PROTECTION OF CHILDREN) ACT, 2000",5013,Women & Child Protection,high
+5292,"DOWRY PROHIBITION ACT, 1961 ALONG WITH RULES AND RELEVANT PROVISIONS OF IPC & EVIDENCE AND CRPC RELA",5009,Women & Child Protection,high
+10155,Maintenance Act,5005,Family & Marriage,medium
+12455,PETITION UNDER SECTION 13 OF 3 OF BIRTH AND DEATH REGISTRATION ACT 1969,5002,Civil Registration (Births & Deaths),high
+13334,Prevention of Food Adulteration Act,4969,Police & Public Order,medium
+22719,U/o.7 Rule 1 C.P.C.,4961,Civil Suits & Property (CPC),high
+7577,INFORMATION TECHNOLOGY ACT,4947,Consumer & Commercial,high
+28680,u/s 13   3 of registration of Birth and deaths,4944,Civil Registration (Births & Deaths),high
+2137,92 O KP ACT,4934,Police & Public Order,medium
+12918,"Payment of Gratyity Act, 1972",4921,Labour & Industrial,high
+18891,U/O 7 RULE 1 CPC,4921,Civil Suits & Property (CPC),high
+11186,ORDER 21 RULE 11 OF THE CPC,4910,Civil Suits & Property (CPC),high
+7382,I,4910,Other / Unclear,low
+3822,C. G. Gambeling Act.,4910,"Prohibition, Excise & Gambling",high
+5961,Election Act,4905,Other / Unclear,medium
+2890,"Arbitration and Conciliation Act, 1996",4902,Consumer & Commercial,high
+8082,IndustrialDisputesAct,4899,Labour & Industrial,high
+10732,N. D. P. S. ACT,4854,Narcotics & Drugs,high
+25726,Under Sec,4844,Other / Unclear,low
+13406,Prevention of cruelty to Animals Act,4835,Police & Public Order,medium
+9350,Labour Laws (Exemption from Furnishing Returns and  Maintaining Registers by certain Establishments),4833,Labour & Industrial,high
+14125,RAILWAY ACT 1989,4829,Railways & Transport Regulation,high
+26969,Under sec 10.3 and 13.3 Birth and Death Act,4825,Civil Registration (Births & Deaths),high
+3679,"Bombay Provincial Municipal Corporation Act, 1949",4806,"Electricity, Municipal & Utilities",high
+15708,Sec 438 of Cr. P.C,4788,Criminal Procedure & Bail,high
+12587,"PREVENTION OF CORRUPTION ACT, 1988",4785,Police & Public Order,medium
+9444,LandAcquisitionAct,4779,"Land, Tenancy & Revenue",high
+5814,"ELECTRICITY ACT, 1910",4777,"Electricity, Municipal & Utilities",high
+16496,Suit For Declaration,4767,Civil Suits & Property (CPC),medium
+10085,Maharashtra Prevention of Defacement of Property Act,4767,Police & Public Order,medium
+18877,U/O 7 RULE  OF 1 C.P.C.,4741,Civil Suits & Property (CPC),high
+14133,RAILWAYS ACT,4733,Railways & Transport Regulation,high
+7093,HINDU ADOPTION AND MAINTENENCE ACT,4722,Family & Marriage,high
+27756,Wild Life (Protection) Act,4704,Other / Unclear,medium
+7415,I.P.C Police,4702,Penal Code Offences (IPC),medium
+2143,92 O and R KP Act,4692,Police & Public Order,medium
+10761,,4689,Other / Unclear,low
+10512,Mohammadan Law By Muallah,4678,Family & Marriage,medium
+16220,Shops and Establishments Act (Maharashtra),4677,Labour & Industrial,high
+10731,N. D. P. S.  Narcotics Drugs Psychotropic Substance   Act,4668,Narcotics & Drugs,high
+5130,Crl.Case under Karnataka Police Act,4652,Police & Public Order,high
+2169,92 r K.P. ACT.,4647,Police & Public Order,medium
+26172,Under Section 13  3 of  Birth and Death ACt,4646,Civil Registration (Births & Deaths),high
+21020,U/S 92 O and R KP Act,4636,Police & Public Order,medium
+27910,Zilla Parishad & Panchayat Samiti Act,4635,"Land, Tenancy & Revenue",medium
+19755,U/S 13 3 Birth and Death Reg Act,4625,Civil Registration (Births & Deaths),high
+10190,Mandatory Injuction,4624,Other / Unclear,high
+4881,Consumer Protection Act,4617,Consumer & Commercial,high
+12601,"PREVENTION OF CRUELTY TO ANIMALS ACT, 1960",4608,Other / Unclear,medium
+25015,UTTAR PRADESH NAGAR PALIKA ADHINIYAM(2)1916,4593,"Electricity, Municipal & Utilities",high
+13064,Police Act 34,4590,Police & Public Order,high
+5873,ESSENTIAL COMMODITIES ACT 1955,4586,Other / Unclear,medium
+10419,Mines and Minerals(Development and Regulation)ACT1957,4583,Other / Unclear,medium
+2296,"ABKARI SHOPS DISPOSAL RULES, 2002 (KERALA)",4580,"Prohibition, Excise & Gambling",high
+13054,Police (Bihar amendment ) Act,4566,Police & Public Order,high
+4310,Central Excise Tariff Act,4565,"Tax, Customs & Court Fees",high
+15521,Scheduled Castes and Scheduled Tribes Orders (Amendment)  Act,4554,Other / Unclear,medium
+1842,60 Excise Act,4533,"Prohibition, Excise & Gambling",high
+6350,FAMILY COURT ACT,4506,Family & Marriage,high
+5811,ELECTRICITY (SUPPLY) ACT,4502,"Electricity, Municipal & Utilities",high
+29055,u/sec.,4501,Other / Unclear,high
+10755,N.I. Act,4478,Cheque Bounce (Negotiable Instruments),high
+13638,"Protection of Children from Sexual Offences Act, 2012",4464,Women & Child Protection,high
+28183,order 13 3 of Birth and Death Act,4462,Civil Registration (Births & Deaths),high
+24673,UNDER SECTION,4447,Other / Unclear,high
+20724,U/S 5/200 R/W 138 NI ACT,4434,Cheque Bounce (Negotiable Instruments),high
+18916,U/O 7 Rule 1 CPC,4431,Civil Suits & Property (CPC),high
+14414,Railway Claims Tribunal Act,4413,Railways & Transport Regulation,high
+3512,Bihar Prohibition and Excise Act-2016,4407,"Prohibition, Excise & Gambling",high
+3145,BENGAL EXCISE ACT,4399,"Prohibition, Excise & Gambling",high
+3821,C. G. Excise Act.,4394,"Prohibition, Excise & Gambling",high
+10756,N.I. Act.,4373,Cheque Bounce (Negotiable Instruments),high
+3339,Bengal Bonded Warehouse Association Act,4366,Consumer & Commercial,medium
+2678,All-India Services Regulations (Indemnity) Act,4356,Other / Unclear,medium
+620,185 M.V Act,4343,Motor Vehicles & Accident Claims,high
+15606,Sec 138 of  NI Act,4336,Cheque Bounce (Negotiable Instruments),high
+5158,Customs Act,4334,"Tax, Customs & Court Fees",high
+7855,Indian Motor Vehicle Act,4328,Motor Vehicles & Accident Claims,high
+7249,Hindu Adoption Act,4323,Family & Marriage,high
+4614,Civil Cases \,4321,Civil Suits & Property (CPC),medium
+25244,Under Order 21 Rule 11 of CPC,4320,Civil Suits & Property (CPC),high
+345,135 of I.E. Act.,4320,"Electricity, Municipal & Utilities",medium
+24739,UNDER SECTION 138 OF N I ACT,4320,Cheque Bounce (Negotiable Instruments),high
+3604,Birth and Death act,4306,Civil Registration (Births & Deaths),high
+4437,Child Labor Act 1986,4305,Labour & Industrial,high
+6751,"GUJARAT (BOMBAY) RENTS, HOTEL AND LODGING HOUSE RATES CONTROL ACT, 1947",4301,"Land, Tenancy & Revenue",high
+28694,"u/s 13 of 3, Birth and Death act",4291,Civil Registration (Births & Deaths),high
+7660,Immoral Traffic (Prevention) Act,4273,Women & Child Protection,high
+21504,U/Sec 372 indian sessions act,4264,Other / Unclear,medium
+12953,Permanent Injunction,4256,Other / Unclear,high
+17024,Tamilnadu Court Fee Act,4254,"Tax, Customs & Court Fees",high

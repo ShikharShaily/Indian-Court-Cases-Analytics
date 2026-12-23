@@ -1,0 +1,633 @@
+district_key,state_code,dist_code,district_name,state_name
+D01-01,01,01,Nandurbar,Maharashtra
+D01-02,01,02,Dhule,Maharashtra
+D01-03,01,03,Jalgaon,Maharashtra
+D01-04,01,04,Buldhana,Maharashtra
+D01-05,01,05,Akola,Maharashtra
+D01-07,01,07,Amravati,Maharashtra
+D01-08,01,08,Wardha,Maharashtra
+D01-09,01,09,Nagpur,Maharashtra
+D01-10,01,10,Bhandara,Maharashtra
+D01-11,01,11,Gondia,Maharashtra
+D01-12,01,12,Gadchiroli,Maharashtra
+D01-13,01,13,Chandrapur,Maharashtra
+D01-14,01,14,Yavatmal,Maharashtra
+D01-15,01,15,Nanded,Maharashtra
+D01-17,01,17,Parbhani,Maharashtra
+D01-18,01,18,Jalna,Maharashtra
+D01-19,01,19,Aurangabad,Maharashtra
+D01-20,01,20,Nashik,Maharashtra
+D01-21,01,21,Thane,Maharashtra
+D01-23,01,23,Mumbai CMM Courts,Maharashtra
+D01-24,01,24,Raigad,Maharashtra
+D01-25,01,25,Pune,Maharashtra
+D01-26,01,26,Ahmednagar,Maharashtra
+D01-27,01,27,Beed,Maharashtra
+D01-28,01,28,Latur,Maharashtra
+D01-29,01,29,Osmanabad,Maharashtra
+D01-30,01,30,Solapur,Maharashtra
+D01-31,01,31,Satara,Maharashtra
+D01-32,01,32,Ratnagiri,Maharashtra
+D01-33,01,33,Sindhudurg,Maharashtra
+D01-34,01,34,Kolhapur,Maharashtra
+D01-35,01,35,Sangli,Maharashtra
+D01-36,01,36,Washim,Maharashtra
+D01-37,01,37,Mumbai City Civil Court,Maharashtra
+D01-38,01,38,Mumbai Small Causes Court,Maharashtra
+D01-39,01,39,Mumbai Motor Accident Claims T,Maharashtra
+D01-40,01,40,Maharashtra Industrial and Lab,Maharashtra
+D01-41,01,41,Mah State Cooperative Appellat,Maharashtra
+D01-42,01,42,Maharashtra-Family Courts,Maharashtra
+D01-43,01,43,Maharashtra-School Tribunals,Maharashtra
+D02-02,02,02,Ananthapur,Andhra Pradesh
+D02-03,02,03,Chittoor,Andhra Pradesh
+D02-04,02,04,East Godavari,Andhra Pradesh
+D02-05,02,05,Guntur,Andhra Pradesh
+D02-07,02,07,Kadapa,Andhra Pradesh
+D02-10,02,10,Kurnool,Andhra Pradesh
+D02-11,02,11,Krishna,Andhra Pradesh
+D02-15,02,15,Nellore,Andhra Pradesh
+D02-17,02,17,Prakasham,Andhra Pradesh
+D02-19,02,19,Srikakulam,Andhra Pradesh
+D02-20,02,20,Visakapatnam,Andhra Pradesh
+D02-21,02,21,Vizianagaram,Andhra Pradesh
+D02-23,02,23,West Godavari,Andhra Pradesh
+D03-01,03,01,BELAGAVI,Karnataka
+D03-02,03,02,BAGALKOT,Karnataka
+D03-03,03,03,VIJAYAPURA,Karnataka
+D03-04,03,04,KALABURAGI,Karnataka
+D03-05,03,05,BIDAR,Karnataka
+D03-06,03,06,RAICHUR,Karnataka
+D03-07,03,07,KOPPAL,Karnataka
+D03-08,03,08,GADAG,Karnataka
+D03-09,03,09,DHARWAD,Karnataka
+D03-10,03,10,UTTARA KANNADA,Karnataka
+D03-11,03,11,HAVERI,Karnataka
+D03-12,03,12,BALLARI,Karnataka
+D03-13,03,13,CHITRADURGA,Karnataka
+D03-14,03,14,DAVANGERE,Karnataka
+D03-15,03,15,SHIVAMOGGA,Karnataka
+D03-16,03,16,UDUPI,Karnataka
+D03-17,03,17,CHIKKAMAGALURU,Karnataka
+D03-18,03,18,TUMAKURU,Karnataka
+D03-19,03,19,KOLAR,Karnataka
+D03-20,03,20,BENGALURU,Karnataka
+D03-21,03,21,BENGALURU RURAL,Karnataka
+D03-22,03,22,MANDYA,Karnataka
+D03-23,03,23,HASSAN,Karnataka
+D03-24,03,24,DAKSHINA KANNADA,Karnataka
+D03-25,03,25,KODAGU,Karnataka
+D03-26,03,26,MYSURU,Karnataka
+D03-27,03,27,CHAMRAJNAGAR,Karnataka
+D03-28,03,28,RAMANAGARAM,Karnataka
+D03-29,03,29,CHIKKABALLAPUR,Karnataka
+D03-30,03,30,YADGIR.,Karnataka
+D04-01,04,01,Kasaragod,Kerala
+D04-02,04,02,Ernakulam,Kerala
+D04-03,04,03,Kannur,Kerala
+D04-04,04,04,Thrissur,Kerala
+D04-05,04,05,Kozhikode,Kerala
+D04-06,04,06,Alappuzha,Kerala
+D04-07,04,07,Idukki,Kerala
+D04-08,04,08,Palakkad,Kerala
+D04-09,04,09,Thiruvananthapuram,Kerala
+D04-10,04,10,Kottayam,Kerala
+D04-11,04,11,Malappuram,Kerala
+D04-12,04,12,Pathanamthitta,Kerala
+D04-13,04,13,Lakshadweep,Kerala
+D04-15,04,15,Kollam,Kerala
+D04-16,04,16,Wayanad,Kerala
+D05-01,05,01,Hamirpur,Himachal Pradesh
+D05-02,05,02,Kangra,Himachal Pradesh
+D05-03,05,03,Sirmaur,Himachal Pradesh
+D05-04,05,04,Una,Himachal Pradesh
+D05-05,05,05,Solan,Himachal Pradesh
+D05-06,05,06,Mandi,Himachal Pradesh
+D05-07,05,07,Bilaspur,Himachal Pradesh
+D05-08,05,08,Chamba,Himachal Pradesh
+D05-09,05,09,Kinnaur,Himachal Pradesh
+D05-10,05,10,Kullu,Himachal Pradesh
+D05-11,05,11,Shimla,Himachal Pradesh
+D06-01,06,01,Kamrup Metro,Assam
+D06-02,06,02,Tinsukia,Assam
+D06-03,06,03,Sivasagar,Assam
+D06-04,06,04,Morigaon,Assam
+D06-05,06,05,Lakhimpur,Assam
+D06-06,06,06,Sonitpur,Assam
+D06-07,06,07,Dibrugarh,Assam
+D06-08,06,08,Darrang,Assam
+D06-09,06,09,Bongaigaon,Assam
+D06-10,06,10,Nagaon,Assam
+D06-11,06,11,Jorhat,Assam
+D06-12,06,12,Karimganj,Assam
+D06-13,06,13,Cachar,Assam
+D06-15,06,15,Nalbari,Assam
+D06-16,06,16,Dhubri,Assam
+D06-17,06,17,Dhemaji,Assam
+D06-18,06,18,Goalpara,Assam
+D06-19,06,19,Golaghat,Assam
+D06-20,06,20,Barpeta,Assam
+D06-21,06,21,Hailakandi,Assam
+D06-22,06,22,Kokrajhar,Assam
+D06-23,06,23,Kamrup,Assam
+D06-24,06,24,Udalguri,Assam
+D06-25,06,25,Chirang,Assam
+D06-26,06,26,Karbi Anglong,Assam
+D06-27,06,27,Baksa,Assam
+D06-28,06,28,Dima Hasao,Assam
+D07-01,07,01,Bokaro,Jharkhand
+D07-02,07,02,Dumka,Jharkhand
+D07-03,07,03,Koderma,Jharkhand
+D07-04,07,04,West Singhbhum at Chaibasa,Jharkhand
+D07-05,07,05,Gumla,Jharkhand
+D07-06,07,06,Godda,Jharkhand
+D07-07,07,07,Hazaribagh,Jharkhand
+D07-08,07,08,Lohardaga,Jharkhand
+D07-09,07,09,Dhanbad,Jharkhand
+D07-10,07,10,Giridih,Jharkhand
+D07-11,07,11,East Singhbhum at Jamshedpur,Jharkhand
+D07-12,07,12,Jamtara,Jharkhand
+D07-13,07,13,Chatra,Jharkhand
+D07-14,07,14,Pakur,Jharkhand
+D07-15,07,15,Seraikella,Jharkhand
+D07-16,07,16,Deoghar,Jharkhand
+D07-17,07,17,Daltonganj,Jharkhand
+D07-18,07,18,Simdega,Jharkhand
+D07-19,07,19,Latehar,Jharkhand
+D07-20,07,20,Garhwa,Jharkhand
+D07-21,07,21,Sahibganj,Jharkhand
+D07-22,07,22,Ranchi,Jharkhand
+D07-23,07,23,RAMGARH,Jharkhand
+D07-24,07,24,KHUNTI,Jharkhand
+D08-01,08,01,Patna,Bihar
+D08-02,08,02,Kaimur at Bhabhua,Bihar
+D08-03,08,03,Samastipur,Bihar
+D08-04,08,04,Saran at Chapra,Bihar
+D08-05,08,05,Katihar,Bihar
+D08-06,08,06,Begusarai,Bihar
+D08-07,08,07,Banka,Bihar
+D08-09,08,09,Purnea,Bihar
+D08-10,08,10,Motihari,Bihar
+D08-11,08,11,Munger,Bihar
+D08-12,08,12,Madhepura,Bihar
+D08-13,08,13,Rohtas Sasaram,Bihar
+D08-14,08,14,Khagaria,Bihar
+D08-15,08,15,Jamui,Bihar
+D08-16,08,16,Aurangabad,Bihar
+D08-17,08,17,Darbhanga,Bihar
+D08-18,08,18,Madhubani,Bihar
+D08-19,08,19,Lakhisarai,Bihar
+D08-20,08,20,Sheikhpura,Bihar
+D08-21,08,21,Saharsa,Bihar
+D08-22,08,22,Supaul,Bihar
+D08-23,08,23,Gopalganj,Bihar
+D08-24,08,24,Araria,Bihar
+D08-25,08,25,Kishanganj,Bihar
+D08-26,08,26,Buxar,Bihar
+D08-27,08,27,Nawada,Bihar
+D08-28,08,28,Bettiah,Bihar
+D08-29,08,29,Siwan,Bihar
+D08-30,08,30,Nalanda,Bihar
+D08-31,08,31,Sitamarhi,Bihar
+D08-33,08,33,Bhojpur,Bihar
+D08-34,08,34,Bhagalpur,Bihar
+D08-35,08,35,Gaya,Bihar
+D08-36,08,36,Jehanabad,Bihar
+D08-37,08,37,Sheohar,Bihar
+D08-38,08,38,Muzaffarpur,Bihar
+D08-39,08,39,Vaishali,Bihar
+D09-01,09,01,Rajsamand,Rajasthan
+D09-02,09,02,Alwar,Rajasthan
+D09-03,09,03,Dausa,Rajasthan
+D09-04,09,04,Jaipur Metro I,Rajasthan
+D09-05,09,05,Tonk,Rajasthan
+D09-06,09,06,Bikaner,Rajasthan
+D09-07,09,07,Ganganagar,Rajasthan
+D09-08,09,08,Merta (Nagaur),Rajasthan
+D09-09,09,09,Udaipur,Rajasthan
+D09-10,09,10,Bundi,Rajasthan
+D09-11,09,11,Hanumangarh,Rajasthan
+D09-12,09,12,Baran,Rajasthan
+D09-13,09,13,Bharatpur,Rajasthan
+D09-14,09,14,Ajmer,Rajasthan
+D09-18,09,18,Jhunjhunu,Rajasthan
+D09-19,09,19,Pali,Rajasthan
+D09-20,09,20,Kota,Rajasthan
+D09-21,09,21,Jalore,Rajasthan
+D09-22,09,22,Jhalawar,Rajasthan
+D09-23,09,23,Pratapgarh,Rajasthan
+D09-24,09,24,Dungarpur,Rajasthan
+D09-25,09,25,Banswara,Rajasthan
+D09-26,09,26,Sirohi,Rajasthan
+D09-27,09,27,Balotra Barmer,Rajasthan
+D09-28,09,28,Jodhpur Metro,Rajasthan
+D09-29,09,29,Karauli,Rajasthan
+D09-30,09,30,Chittorgarh,Rajasthan
+D09-31,09,31,Bhilwara,Rajasthan
+D09-32,09,32,Jaiselmer,Rajasthan
+D09-33,09,33,Churu,Rajasthan
+D09-34,09,34,Dholpur,Rajasthan
+D09-35,09,35,Sikar,Rajasthan
+D09-36,09,36,Sawai Madhopur,Rajasthan
+D09-38,09,38,Jaipur District,Rajasthan
+D09-39,09,39,Jodhpur District,Rajasthan
+D09-40,09,40,Jaipur Metro II,Rajasthan
+D10-01,10,01,Dharmapuri,Tamil Nadu
+D10-02,10,02,Pudukkottai,Tamil Nadu
+D10-03,10,03,Tirunelveli,Tamil Nadu
+D10-04,10,04,Theni,Tamil Nadu
+D10-05,10,05,Namakkal,Tamil Nadu
+D10-06,10,06,Nagapattinam,Tamil Nadu
+D10-07,10,07,Kanniyakumari,Tamil Nadu
+D10-08,10,08,Tiruchirappalli,Tamil Nadu
+D10-09,10,09,Thoothukudi,Tamil Nadu
+D10-10,10,10,Viluppuram,Tamil Nadu
+D10-11,10,11,Vellore,Tamil Nadu
+D10-12,10,12,Salem,Tamil Nadu
+D10-13,10,13,Chennai,Tamil Nadu
+D10-14,10,14,Virudhunagar,Tamil Nadu
+D10-15,10,15,Madurai,Tamil Nadu
+D10-16,10,16,The Nilgiris,Tamil Nadu
+D10-17,10,17,Thanjavur,Tamil Nadu
+D10-18,10,18,Coimbatore,Tamil Nadu
+D10-19,10,19,Karur,Tamil Nadu
+D10-20,10,20,Cuddalore,Tamil Nadu
+D10-21,10,21,Ramanathapuram,Tamil Nadu
+D10-22,10,22,Tiruvannamalai,Tamil Nadu
+D10-23,10,23,Perambalur,Tamil Nadu
+D10-24,10,24,Erode,Tamil Nadu
+D10-25,10,25,Tiruvarur,Tamil Nadu
+D10-26,10,26,Krishnagiri,Tamil Nadu
+D10-27,10,27,Dindigul,Tamil Nadu
+D10-28,10,28,Puducherry,Tamil Nadu
+D10-29,10,29,Sivagangai,Tamil Nadu
+D10-30,10,30,Ariyalur,Tamil Nadu
+D10-31,10,31,Kancheepuram,Tamil Nadu
+D10-32,10,32,Tiruvallur,Tamil Nadu
+D10-33,10,33,Tiruppur,Tamil Nadu
+D11-01,11,01,Cuttack,Orissa
+D11-02,11,02,Kendrapada,Orissa
+D11-03,11,03,Nuapada,Orissa
+D11-04,11,04,Ganjam,Orissa
+D11-05,11,05,Balasore,Orissa
+D11-06,11,06,Koraput,Orissa
+D11-07,11,07,Dhenkanal,Orissa
+D11-08,11,08,Khurda,Orissa
+D11-09,11,09,Gajapati,Orissa
+D11-10,11,10,Kalahandi,Orissa
+D11-11,11,11,Sambalpur,Orissa
+D11-12,11,12,Jharsuguda,Orissa
+D11-13,11,13,Keonjhar,Orissa
+D11-14,11,14,Jagatsinghpur,Orissa
+D11-15,11,15,Puri,Orissa
+D11-16,11,16,Sundargarh,Orissa
+D11-17,11,17,Balangir,Orissa
+D11-18,11,18,Bhadrak,Orissa
+D11-19,11,19,Jajpur,Orissa
+D11-20,11,20,Sonepur,Orissa
+D11-21,11,21,Rayagada,Orissa
+D11-22,11,22,Nayagarh,Orissa
+D11-23,11,23,Kandhamal,Orissa
+D11-24,11,24,Boudh,Orissa
+D11-26,11,26,Mayurbhanj,Orissa
+D11-27,11,27,Anugul,Orissa
+D11-29,11,29,Bargarh,Orissa
+D11-30,11,30,Deogarh,Orissa
+D11-31,11,31,Malkangiri,Orissa
+D11-32,11,32,Nabarangpur,Orissa
+D12-01,12,01,Kathua,Jammu and Kashmir
+D12-02,12,02,Udhampur,Jammu and Kashmir
+D12-03,12,03,Baramulla,Jammu and Kashmir
+D12-04,12,04,Anantnag,Jammu and Kashmir
+D12-05,12,05,Srinagar,Jammu and Kashmir
+D12-06,12,06,Pulwama,Jammu and Kashmir
+D12-07,12,07,Ganderbal,Jammu and Kashmir
+D12-08,12,08,Budgam,Jammu and Kashmir
+D12-09,12,09,Reasi,Jammu and Kashmir
+D12-10,12,10,Shopian,Jammu and Kashmir
+D12-11,12,11,Kupwara,Jammu and Kashmir
+D12-12,12,12,Poonch,Jammu and Kashmir
+D12-13,12,13,Rajouri,Jammu and Kashmir
+D12-14,12,14,Ramban,Jammu and Kashmir
+D12-15,12,15,Doda,Jammu and Kashmir
+D12-16,12,16,Leh,Jammu and Kashmir
+D12-17,12,17,Kargil,Jammu and Kashmir
+D12-18,12,18,Bandipora,Jammu and Kashmir
+D12-19,12,19,Jammu,Jammu and Kashmir
+D12-20,12,20,Kulgam,Jammu and Kashmir
+D12-21,12,21,Samba,Jammu and Kashmir
+D12-22,12,22,Kishtwar,Jammu and Kashmir
+D13-01,13,01,Allahabad,Uttar Pradesh
+D13-02,13,02,Bareilly,Uttar Pradesh
+D13-03,13,03,Gorakhpur,Uttar Pradesh
+D13-04,13,04,Hardoi,Uttar Pradesh
+D13-05,13,05,Chitrakoot,Uttar Pradesh
+D13-06,13,06,Meerut,Uttar Pradesh
+D13-07,13,07,Bahraich,Uttar Pradesh
+D13-08,13,08,Ghaziabad,Uttar Pradesh
+D13-09,13,09,Fatehpur,Uttar Pradesh
+D13-10,13,10,Lakhimpur,Uttar Pradesh
+D13-11,13,11,Shravasti,Uttar Pradesh
+D13-12,13,12,Jaunpur,Uttar Pradesh
+D13-13,13,13,Pilibhit,Uttar Pradesh
+D13-14,13,14,Mainpuri,Uttar Pradesh
+D13-15,13,15,Ambedkar Nagar,Uttar Pradesh
+D13-16,13,16,Sitapur,Uttar Pradesh
+D13-17,13,17,Auraiya,Uttar Pradesh
+D13-18,13,18,Budaun,Uttar Pradesh
+D13-19,13,19,Kanpur Nagar,Uttar Pradesh
+D13-20,13,20,Gautam Buddha Nagar,Uttar Pradesh
+D13-21,13,21,Ballia,Uttar Pradesh
+D13-22,13,22,Bhadohi SR Nagar,Uttar Pradesh
+D13-23,13,23,Lalitpur,Uttar Pradesh
+D13-24,13,24,Lucknow,Uttar Pradesh
+D13-25,13,25,Etah,Uttar Pradesh
+D13-26,13,26,Muzaffarnagar,Uttar Pradesh
+D13-27,13,27,Varanasi,Uttar Pradesh
+D13-28,13,28,Ghazipur,Uttar Pradesh
+D13-29,13,29,Firozabad,Uttar Pradesh
+D13-30,13,30,Agra,Uttar Pradesh
+D13-31,13,31,Pratapgarh,Uttar Pradesh
+D13-33,13,33,Etawah,Uttar Pradesh
+D13-34,13,34,Kushinagar,Uttar Pradesh
+D13-35,13,35,Jyotiba Phule Nagar,Uttar Pradesh
+D13-36,13,36,Barabanki,Uttar Pradesh
+D13-37,13,37,Kaushambi,Uttar Pradesh
+D13-38,13,38,Mahoba,Uttar Pradesh
+D13-39,13,39,Banda,Uttar Pradesh
+D13-40,13,40,Kanshi Ram Nagar,Uttar Pradesh
+D13-41,13,41,Deoria,Uttar Pradesh
+D13-42,13,42,Mau,Uttar Pradesh
+D13-43,13,43,Aligarh,Uttar Pradesh
+D13-44,13,44,Azamgarh,Uttar Pradesh
+D13-45,13,45,Baghpat,Uttar Pradesh
+D13-46,13,46,Basti,Uttar Pradesh
+D13-47,13,47,Bijnor,Uttar Pradesh
+D13-48,13,48,Bulandshahr,Uttar Pradesh
+D13-49,13,49,Faizabad,Uttar Pradesh
+D13-50,13,50,Gonda,Uttar Pradesh
+D13-51,13,51,Kanpur Dehat,Uttar Pradesh
+D13-52,13,52,Maharajganj,Uttar Pradesh
+D13-53,13,53,Mathura,Uttar Pradesh
+D13-54,13,54,Moradabad,Uttar Pradesh
+D13-55,13,55,Raebareli,Uttar Pradesh
+D13-56,13,56,Rampur,Uttar Pradesh
+D13-57,13,57,Saharanpur,Uttar Pradesh
+D13-58,13,58,Shahjahanpur,Uttar Pradesh
+D13-59,13,59,Siddharthnagar,Uttar Pradesh
+D13-60,13,60,Sonbhadra,Uttar Pradesh
+D13-61,13,61,Sultanpur,Uttar Pradesh
+D13-62,13,62,Unnao,Uttar Pradesh
+D13-63,13,63,Farrukhabad,Uttar Pradesh
+D13-64,13,64,Hamirpur,Uttar Pradesh
+D13-65,13,65,Hathras,Uttar Pradesh
+D13-66,13,66,Jhansi,Uttar Pradesh
+D13-67,13,67,Balrampur,Uttar Pradesh
+D13-68,13,68,Mirzapur,Uttar Pradesh
+D13-69,13,69,Kannauj,Uttar Pradesh
+D13-70,13,70,Jalaun,Uttar Pradesh
+D13-71,13,71,Santkabir Nagar,Uttar Pradesh
+D13-73,13,73,Hapur,Uttar Pradesh
+D13-74,13,74,Sambhal at Chandausi,Uttar Pradesh
+D13-75,13,75,Chandauli,Uttar Pradesh
+D13-76,13,76,Shamli,Uttar Pradesh
+D14-01,14,01,Karnal,Haryana
+D14-02,14,02,Sirsa,Haryana
+D14-03,14,03,Ambala,Haryana
+D14-04,14,04,Bhiwani,Haryana
+D14-05,14,05,Faridabad,Haryana
+D14-06,14,06,Gurugram,Haryana
+D14-07,14,07,Hisar,Haryana
+D14-08,14,08,Jhajjar,Haryana
+D14-09,14,09,Jind,Haryana
+D14-10,14,10,Kurukshetra,Haryana
+D14-11,14,11,Narnaul,Haryana
+D14-12,14,12,Rohtak,Haryana
+D14-13,14,13,Sonepat,Haryana
+D14-14,14,14,Panchkula,Haryana
+D14-15,14,15,Fatehabad,Haryana
+D14-16,14,16,Kaithal,Haryana
+D14-17,14,17,Rewari,Haryana
+D14-18,14,18,Panipat,Haryana
+D14-19,14,19,Nuh,Haryana
+D14-20,14,20,Yamunanagar,Haryana
+D14-23,14,23,Palwal,Haryana
+D15-01,15,01,Nainital,Uttarakhand
+D15-02,15,02,Pauri Garhwal,Uttarakhand
+D15-03,15,03,Tehri Garhwal,Uttarakhand
+D15-04,15,04,Udham Singh Nagar,Uttarakhand
+D15-05,15,05,Dehradun,Uttarakhand
+D15-06,15,06,Uttarkashi,Uttarakhand
+D15-07,15,07,Almora,Uttarakhand
+D15-08,15,08,Chamoli,Uttarakhand
+D15-09,15,09,Haridwar,Uttarakhand
+D15-13,15,13,Champawat,Uttarakhand
+D15-14,15,14,Bageshwar,Uttarakhand
+D15-15,15,15,Pithoragarh,Uttarakhand
+D15-16,15,16,Rudraprayag,Uttarakhand
+D16-01,16,01,Malda,West Bengal
+D16-02,16,02,Hooghly,West Bengal
+D16-03,16,03,Calcutta,West Bengal
+D16-04,16,04,Jalpaiguri,West Bengal
+D16-06,16,06,Coochbehar,West Bengal
+D16-07,16,07,Paschim Medinpur,West Bengal
+D16-08,16,08,Birbhum,West Bengal
+D16-09,16,09,Purba Medinipur,West Bengal
+D16-10,16,10,Purulia,West Bengal
+D16-11,16,11,Howrah,West Bengal
+D16-12,16,12,Murshidabad,West Bengal
+D16-13,16,13,South Dinajpur,West Bengal
+D16-14,16,14,North  Twenty Four Parganas,West Bengal
+D16-17,16,17,Darjeeling,West Bengal
+D16-18,16,18,Purba Bardhaman,West Bengal
+D16-19,16,19,Bankura,West Bengal
+D16-20,16,20,South Twenty Four Parganas,West Bengal
+D16-21,16,21,North Dinajpur,West Bengal
+D16-22,16,22,Nadia,West Bengal
+D16-23,16,23,kalimpong,West Bengal
+D16-24,16,24,Paschim Bardhaman,West Bengal
+D16-25,16,25,Jhargram,West Bengal
+D17-11,17,11,GANDHINAGAR,Gujarat
+D17-13,17,13,Ahmedabad,Gujarat
+D17-14,17,14,SURAT,Gujarat
+D17-15,17,15,Mahesana,Gujarat
+D17-16,17,16,RAJKOT,Gujarat
+D17-17,17,17,Amreli,Gujarat
+D17-18,17,18,Anand,Gujarat
+D17-19,17,19,Banaskanth at Palanpur,Gujarat
+D17-20,17,20,Bharuch,Gujarat
+D17-21,17,21,Bhavnagar,Gujarat
+D17-22,17,22,Dahod,Gujarat
+D17-23,17,23,Jamnagar,Gujarat
+D17-24,17,24,Junagadh,Gujarat
+D17-25,17,25,Kheda at Nadiad,Gujarat
+D17-26,17,26,kachchh at Bhuj,Gujarat
+D17-27,17,27,Panchmahal at Godhra,Gujarat
+D17-28,17,28,Patan,Gujarat
+D17-29,17,29,Sabarkantha at Himmatnagar,Gujarat
+D17-30,17,30,Surendranagar,Gujarat
+D17-31,17,31,Vadodara,Gujarat
+D17-32,17,32,Navsari,Gujarat
+D17-33,17,33,Narmada,Gujarat
+D17-34,17,34,Tapi,Gujarat
+D17-35,17,35,Valsad,Gujarat
+D17-36,17,36,Porbandar,Gujarat
+D17-37,17,37,Gir Somnath at Veraval,Gujarat
+D17-38,17,38,Aravalli at Modasa,Gujarat
+D17-39,17,39,MORBI,Gujarat
+D17-40,17,40,Devbhumi Dwarka at Khambhaliya,Gujarat
+D17-41,17,41,Chhota Udepur,Gujarat
+D17-42,17,42,Mahisagar at Lunawada,Gujarat
+D17-43,17,43,BOTAD,Gujarat
+D18-01,18,01,Korba,Chhattisgarh
+D18-02,18,02,Bilaspur,Chhattisgarh
+D18-03,18,03,Raipur,Chhattisgarh
+D18-04,18,04,Surguja,Chhattisgarh
+D18-05,18,05,Dhamtari,Chhattisgarh
+D18-06,18,06,Raigarh,Chhattisgarh
+D18-07,18,07,Durg,Chhattisgarh
+D18-09,18,09,Kawardha,Chhattisgarh
+D18-10,18,10,Rajnandgaon,Chhattisgarh
+D18-11,18,11,Koriya,Chhattisgarh
+D18-12,18,12,Mahasamund,Chhattisgarh
+D18-13,18,13,Kanker,Chhattisgarh
+D18-15,18,15,Bastar,Chhattisgarh
+D18-16,18,16,Jashpur,Chhattisgarh
+D18-17,18,17,Dantewada,Chhattisgarh
+D18-18,18,18,Janjgir,Chhattisgarh
+D18-19,18,19,Balod,Chhattisgarh
+D18-20,18,20,Bemetara,Chhattisgarh
+D18-21,18,21,Surajpur,Chhattisgarh
+D18-22,18,22,Kondagaon,Chhattisgarh
+D18-23,18,23,Balodabazar,Chhattisgarh
+D18-24,18,24,Mungeli,Chhattisgarh
+D18-25,18,25,Balrampur Ramanujganj,Chhattisgarh
+D19-01,19,01,Aizawl,Mizoram
+D19-02,19,02,Lunglei,Mizoram
+D20-01,20,01,West Tripura,Tripura
+D20-02,20,02,North Tripura,Tripura
+D20-03,20,03,SouthTripura,Tripura
+D20-05,20,05,Unakoti  Tripura,Tripura
+D20-06,20,06,Gomati District,Tripura
+D20-09,20,09,Sepahijala Tripura,Tripura
+D20-10,20,10,Khowai Tripura,Tripura
+D20-11,20,11,Dhalai Tripura,Tripura
+D21-01,21,01,East Khasi Hills,Meghalaya
+D21-02,21,02,West Garo Hills,Meghalaya
+D21-03,21,03,West Jaintia Hills,Meghalaya
+D21-04,21,04,East Garo Hills,Meghalaya
+D21-05,21,05,Ri Bhoi,Meghalaya
+D21-07,21,07,West Khasi Hills,Meghalaya
+D22-01,22,01,Ludhiana,Punjab
+D22-02,22,02,Jalandhar,Punjab
+D22-03,22,03,Rupnagar,Punjab
+D22-04,22,04,Fatehgarh Sahib,Punjab
+D22-05,22,05,Patiala,Punjab
+D22-06,22,06,Ferozepur,Punjab
+D22-08,22,08,Amritsar,Punjab
+D22-09,22,09,Faridkot,Punjab
+D22-10,22,10,Gurdaspur,Punjab
+D22-11,22,11,Kapurthala,Punjab
+D22-12,22,12,Moga,Punjab
+D22-13,22,13,Mansa,Punjab
+D22-14,22,14,Sri Muktsar Sahib,Punjab
+D22-15,22,15,SBS Nagar,Punjab
+D22-16,22,16,Barnala,Punjab
+D22-17,22,17,Bathinda,Punjab
+D22-18,22,18,Hoshiarpur,Punjab
+D22-19,22,19,Sangrur,Punjab
+D22-21,22,21,Pathankot,Punjab
+D22-23,22,23,Tarn Taran,Punjab
+D22-24,22,24,Mohali,Punjab
+D22-26,22,26,Fazilka,Punjab
+D23-01,23,01,Jabalpur,Madhya Pradesh
+D23-02,23,02,Narsinghpur,Madhya Pradesh
+D23-03,23,03,Hoshangabad,Madhya Pradesh
+D23-04,23,04,Harda,Madhya Pradesh
+D23-05,23,05,Umaria,Madhya Pradesh
+D23-06,23,06,Dindori,Madhya Pradesh
+D23-07,23,07,Panna,Madhya Pradesh
+D23-08,23,08,Alirajpur,Madhya Pradesh
+D23-09,23,09,Jhabua,Madhya Pradesh
+D23-10,23,10,Khandwa,Madhya Pradesh
+D23-11,23,11,Shahdol,Madhya Pradesh
+D23-12,23,12,Sheopur,Madhya Pradesh
+D23-13,23,13,Datia,Madhya Pradesh
+D23-14,23,14,Rajgarh,Madhya Pradesh
+D23-15,23,15,Morena,Madhya Pradesh
+D23-16,23,16,Mandleshwar,Madhya Pradesh
+D23-17,23,17,Neemuch,Madhya Pradesh
+D23-18,23,18,Barwani,Madhya Pradesh
+D23-19,23,19,Shajapur,Madhya Pradesh
+D23-20,23,20,Chhindwara,Madhya Pradesh
+D23-21,23,21,Sidhi,Madhya Pradesh
+D23-22,23,22,Anuppur,Madhya Pradesh
+D23-23,23,23,Shivpuri,Madhya Pradesh
+D23-24,23,24,Raisen,Madhya Pradesh
+D23-25,23,25,Sehore,Madhya Pradesh
+D23-26,23,26,Balaghat,Madhya Pradesh
+D23-27,23,27,Damoh,Madhya Pradesh
+D23-28,23,28,Vidisha,Madhya Pradesh
+D23-29,23,29,Bhind,Madhya Pradesh
+D23-30,23,30,Guna,Madhya Pradesh
+D23-31,23,31,Singrauli,Madhya Pradesh
+D23-32,23,32,Satna,Madhya Pradesh
+D23-33,23,33,Seoni,Madhya Pradesh
+D23-34,23,34,Katni,Madhya Pradesh
+D23-35,23,35,Mandsaur,Madhya Pradesh
+D23-36,23,36,Tikamgarh,Madhya Pradesh
+D23-37,23,37,Betul,Madhya Pradesh
+D23-38,23,38,Dhar,Madhya Pradesh
+D23-39,23,39,Chhatarpur,Madhya Pradesh
+D23-40,23,40,Dewas,Madhya Pradesh
+D23-41,23,41,Mandla,Madhya Pradesh
+D23-42,23,42,Ratlam,Madhya Pradesh
+D23-43,23,43,Sagar,Madhya Pradesh
+D23-44,23,44,Gwalior,Madhya Pradesh
+D23-45,23,45,Ujjain,Madhya Pradesh
+D23-46,23,46,Rewa,Madhya Pradesh
+D23-47,23,47,Indore,Madhya Pradesh
+D23-48,23,48,Ashoknagr,Madhya Pradesh
+D23-49,23,49,Burhanpur,Madhya Pradesh
+D23-50,23,50,Bhopal,Madhya Pradesh
+D24-01,24,01,Namchi,Sikkim
+D24-02,24,02,Mangan,Sikkim
+D24-03,24,03,Gyalshing,Sikkim
+D24-04,24,04,Gangtok,Sikkim
+D25-01,25,01,Imphal East,Manipur
+D25-02,25,02,Imphal West,Manipur
+D25-03,25,03,Bishnupur,Manipur
+D25-04,25,04,Thoubal,Manipur
+D25-05,25,05,Senapati,Manipur
+D25-06,25,06,Churachandpur,Manipur
+D25-08,25,08,Chandel,Manipur
+D25-09,25,09,Tamenglong,Manipur
+D26-01,26,01,North East,Delhi
+D26-02,26,02,Shahdara,Delhi
+D26-03,26,03,East,Delhi
+D26-04,26,04,North,Delhi
+D26-05,26,05,North West,Delhi
+D26-06,26,06,South West,Delhi
+D26-07,26,07,New Delhi,Delhi
+D26-08,26,08,Central,Delhi
+D26-09,26,09,West,Delhi
+D26-10,26,10,South,Delhi
+D26-11,26,11,South East,Delhi
+D27-01,27,01,Chandigarh,Chandigarh
+D29-01,29,01,Adilabad,Telangana
+D29-02,29,02,Hyderabad,Telangana
+D29-03,29,03,Karimnagar,Telangana
+D29-04,29,04,Khammam,Telangana
+D29-05,29,05,Mahabubnagar,Telangana
+D29-06,29,06,Medak,Telangana
+D29-07,29,07,Nalgonda,Telangana
+D29-08,29,08,Nizamabad,Telangana
+D29-09,29,09,Rangareddy,Telangana
+D29-10,29,10,Warangal,Telangana
+D30-01,30,01,North Goa,Goa
+D30-02,30,02,South Goa,Goa
+D31-01,31,01,Diu,Diu and Daman
+D31-02,31,02,Daman,Diu and Daman
+D32-01,32,01,Silvassa,DNH at Silvasa
+D33-01,33,01,Unmapped district 01,
+D33-02,33,02,Unmapped district 02,

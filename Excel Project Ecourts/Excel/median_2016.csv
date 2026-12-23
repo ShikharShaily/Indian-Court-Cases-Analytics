@@ -1,0 +1,534 @@
+state_code,category,cases,median_days
+,Other / Unclear,314451,172
+,Family & Marriage,309102,330
+,Women & Child Protection,106706,657
+,"Land, Tenancy & Revenue",90509,405
+,Criminal Procedure & Bail,1160911,102
+,Penal Code Offences (IPC),3006996,459
+,Motor Vehicles & Accident Claims,1186778,93
+,Labour & Industrial,82860,400
+,Narcotics & Drugs,69370,351
+,Police & Public Order,352509,64
+,"Prohibition, Excise & Gambling",658712,105
+,Railways & Transport Regulation,93780,0
+,"Electricity, Municipal & Utilities",178694,536
+,Consumer & Commercial,144060,355
+,Cheque Bounce (Negotiable Instruments),644442,816
+,Civil Suits & Property (CPC),1574142,706
+,"Tax, Customs & Court Fees",20746,499
+,Civil Registration (Births & Deaths),138960,61
+11,Criminal Procedure & Bail,20479,18
+04,Criminal Procedure & Bail,41195,37
+22,Penal Code Offences (IPC),78642,52
+06,Criminal Procedure & Bail,11561,127
+18,Penal Code Offences (IPC),46225,470
+15,Penal Code Offences (IPC),12018,753
+20,Penal Code Offences (IPC),4724,427
+12,Criminal Procedure & Bail,2587,363
+01,Civil Suits & Property (CPC),200978,8539
+09,Labour & Industrial,6140,427
+05,Civil Suits & Property (CPC),37202,534
+09,Police & Public Order,10256,414
+09,"Land, Tenancy & Revenue",4102,222
+21,Narcotics & Drugs,112,14
+05,Motor Vehicles & Accident Claims,17502,20
+25,Women & Child Protection,479,148
+14,"Prohibition, Excise & Gambling",10820,26
+17,Railways & Transport Regulation,10259,0
+01,Motor Vehicles & Accident Claims,106517,74
+14,Other / Unclear,856,265
+10,Women & Child Protection,1420,779
+07,Police & Public Order,1420,222
+08,"Land, Tenancy & Revenue",870,99999
+29,Women & Child Protection,2395,673
+14,"Electricity, Municipal & Utilities",6912,2
+08,Police & Public Order,2240,447
+07,"Land, Tenancy & Revenue",2770,99999
+14,Women & Child Protection,5043,530
+27,Family & Marriage,1103,203
+10,Other / Unclear,1218,332
+30,Family & Marriage,247,316
+22,Consumer & Commercial,7072,369
+02,Women & Child Protection,2371,612
+08,Labour & Industrial,387,99999
+02,"Prohibition, Excise & Gambling",12878,64
+18,Consumer & Commercial,1731,99999
+25,"Prohibition, Excise & Gambling",16,0
+29,"Electricity, Municipal & Utilities",241,278
+25,"Electricity, Municipal & Utilities",289,14
+02,"Electricity, Municipal & Utilities",289,314
+30,Cheque Bounce (Negotiable Instruments),4295,556
+27,Cheque Bounce (Negotiable Instruments),6727,558
+24,Cheque Bounce (Negotiable Instruments),42,244
+31,Cheque Bounce (Negotiable Instruments),37,508
+16,Railways & Transport Regulation,2862,191
+03,Railways & Transport Regulation,2157,0
+10,"Prohibition, Excise & Gambling",16144,0
+07,Labour & Industrial,260,932
+03,Narcotics & Drugs,189,563
+15,Consumer & Commercial,739,41086
+16,Narcotics & Drugs,1408,99999
+29,"Prohibition, Excise & Gambling",7765,283
+29,Other / Unclear,574,293
+02,Other / Unclear,1020,53
+20,Consumer & Commercial,47,633
+25,Other / Unclear,37,72
+24,"Tax, Customs & Court Fees",4,1
+33,Women & Child Protection,1,555
+30,"Tax, Customs & Court Fees",2,99999
+33,Other / Unclear,3,1200
+31,Family & Marriage,1,598
+24,Family & Marriage,3,123
+33,"Prohibition, Excise & Gambling",1,637
+22,Civil Registration (Births & Deaths),1,74
+23,Criminal Procedure & Bail,76007,41
+13,Criminal Procedure & Bail,183949,327
+01,Penal Code Offences (IPC),275191,899
+26,Criminal Procedure & Bail,15474,393
+05,Penal Code Offences (IPC),11005,902
+15,Civil Suits & Property (CPC),13193,304
+18,Civil Suits & Property (CPC),10259,730
+22,Civil Suits & Property (CPC),113112,506
+09,Other / Unclear,8525,289
+14,"Land, Tenancy & Revenue",6829,724
+15,Motor Vehicles & Accident Claims,27931,108
+03,Cheque Bounce (Negotiable Instruments),27607,361
+22,Motor Vehicles & Accident Claims,59115,11
+16,Family & Marriage,20438,348
+18,Motor Vehicles & Accident Claims,10948,96
+07,Women & Child Protection,465,117
+21,Family & Marriage,51,584
+03,Family & Marriage,7993,310
+32,Criminal Procedure & Bail,309,82
+08,Other / Unclear,836,99999
+17,Family & Marriage,10556,267
+17,Cheque Bounce (Negotiable Instruments),74317,706
+08,"Electricity, Municipal & Utilities",2806,99999
+01,Consumer & Commercial,16254,99999
+01,Civil Registration (Births & Deaths),61883,85
+10,Labour & Industrial,4074,216
+20,Civil Suits & Property (CPC),2665,398
+14,Labour & Industrial,5456,99
+09,Women & Child Protection,6078,499
+07,Other / Unclear,188,555
+09,"Prohibition, Excise & Gambling",17441,643
+29,"Land, Tenancy & Revenue",608,994
+02,"Land, Tenancy & Revenue",630,99999
+10,Police & Public Order,3755,15
+02,Labour & Industrial,173,241
+10,"Land, Tenancy & Revenue",3067,511
+08,Women & Child Protection,912,743
+14,Police & Public Order,4787,417
+16,"Tax, Customs & Court Fees",1897,725
+19,Criminal Procedure & Bail,9,291
+05,Consumer & Commercial,411,99999
+25,Police & Public Order,254,8
+09,"Electricity, Municipal & Utilities",8051,349
+07,"Electricity, Municipal & Utilities",1805,762
+16,Cheque Bounce (Negotiable Instruments),4685,99999
+03,"Tax, Customs & Court Fees",346,390
+08,"Prohibition, Excise & Gambling",19424,387
+27,Narcotics & Drugs,176,346
+21,Cheque Bounce (Negotiable Instruments),30,517
+30,Railways & Transport Regulation,337,0
+20,Motor Vehicles & Accident Claims,788,622
+30,Narcotics & Drugs,84,614
+24,Narcotics & Drugs,7,57
+07,"Prohibition, Excise & Gambling",1505,370
+25,"Land, Tenancy & Revenue",42,78
+29,Labour & Industrial,67,877
+02,Police & Public Order,172,99999
+29,Police & Public Order,54,99999
+25,Labour & Industrial,7,0
+24,Railways & Transport Regulation,1,348
+31,Narcotics & Drugs,1,168
+17,Criminal Procedure & Bail,93498,29
+03,Criminal Procedure & Bail,150684,156
+10,Penal Code Offences (IPC),99823,497
+02,Penal Code Offences (IPC),57017,427
+29,Penal Code Offences (IPC),64294,617
+14,Penal Code Offences (IPC),90670,163
+16,Criminal Procedure & Bail,74780,38
+25,Penal Code Offences (IPC),4080,8
+09,Civil Suits & Property (CPC),73567,762
+13,Family & Marriage,64640,476
+08,Civil Suits & Property (CPC),35271,99999
+07,Civil Suits & Property (CPC),7875,97343
+09,Motor Vehicles & Accident Claims,40169,263
+01,Police & Public Order,37474,28
+08,Motor Vehicles & Accident Claims,2549,99999
+22,"Electricity, Municipal & Utilities",830,18
+14,Consumer & Commercial,11448,365
+07,Motor Vehicles & Accident Claims,4784,340
+21,Criminal Procedure & Bail,625,0
+22,Women & Child Protection,3574,525
+11,Railways & Transport Regulation,2128,10
+13,"Tax, Customs & Court Fees",5522,28
+26,Cheque Bounce (Negotiable Instruments),54123,808
+01,"Land, Tenancy & Revenue",41037,197
+01,Labour & Industrial,17368,914
+15,Women & Child Protection,789,592
+02,Consumer & Commercial,2658,685
+10,Civil Registration (Births & Deaths),6117,65
+26,Family & Marriage,6949,34
+23,Family & Marriage,11307,373
+29,Consumer & Commercial,3810,427
+13,Cheque Bounce (Negotiable Instruments),33880,98864
+04,Narcotics & Drugs,5403,465
+10,Consumer & Commercial,2727,342
+18,Women & Child Protection,322,421
+20,Women & Child Protection,201,287
+05,Labour & Industrial,1220,134
+18,"Electricity, Municipal & Utilities",2616,369
+19,Family & Marriage,28,634
+23,Cheque Bounce (Negotiable Instruments),31809,99999
+20,Other / Unclear,28,458
+22,Other / Unclear,233,266
+18,"Prohibition, Excise & Gambling",34885,0
+05,Police & Public Order,909,329
+15,"Prohibition, Excise & Gambling",5413,306
+22,"Prohibition, Excise & Gambling",6711,198
+18,Other / Unclear,1943,57041
+15,"Electricity, Municipal & Utilities",1438,159
+32,Cheque Bounce (Negotiable Instruments),111,367
+11,Narcotics & Drugs,901,99999
+06,Railways & Transport Regulation,1707,592
+05,"Land, Tenancy & Revenue",984,456
+12,Narcotics & Drugs,320,99999
+06,Narcotics & Drugs,383,176
+25,Consumer & Commercial,12,254
+15,Other / Unclear,158,980
+33,Penal Code Offences (IPC),31,614
+20,"Electricity, Municipal & Utilities",6,628
+19,Cheque Bounce (Negotiable Instruments),1,99999
+12,Railways & Transport Regulation,2,50233
+33,Consumer & Commercial,4,735
+32,Family & Marriage,15,430
+14,Civil Registration (Births & Deaths),1,431
+04,Penal Code Offences (IPC),307376,228
+18,Criminal Procedure & Bail,22975,10
+06,Penal Code Offences (IPC),50800,577
+11,Penal Code Offences (IPC),66341,99999
+22,Criminal Procedure & Bail,60156,121
+20,Criminal Procedure & Bail,1758,65
+15,Criminal Procedure & Bail,6967,218
+13,Civil Suits & Property (CPC),237363,870
+13,Motor Vehicles & Accident Claims,246063,114
+03,Other / Unclear,208344,112
+23,Motor Vehicles & Accident Claims,73533,131
+09,Family & Marriage,12507,294
+08,Family & Marriage,8462,664
+23,Civil Suits & Property (CPC),59072,29850
+03,"Prohibition, Excise & Gambling",3783,257
+17,Women & Child Protection,7554,504
+17,"Electricity, Municipal & Utilities",21756,280
+17,"Prohibition, Excise & Gambling",180158,50
+16,Other / Unclear,21466,595
+26,Civil Suits & Property (CPC),28059,422
+16,Women & Child Protection,3617,847
+09,"Tax, Customs & Court Fees",732,156
+29,Railways & Transport Regulation,16,560
+07,Family & Marriage,4178,293
+19,Civil Suits & Property (CPC),13,809
+14,Railways & Transport Regulation,9090,0
+27,"Land, Tenancy & Revenue",1129,420
+04,Consumer & Commercial,7346,332
+12,Consumer & Commercial,706,319
+31,Labour & Industrial,2,977
+03,Women & Child Protection,1097,673
+16,"Prohibition, Excise & Gambling",1382,99999
+12,Penal Code Offences (IPC),7397,99999
+21,Women & Child Protection,47,189
+09,Cheque Bounce (Negotiable Instruments),52961,99999
+16,"Electricity, Municipal & Utilities",10252,822
+10,Narcotics & Drugs,1178,147
+07,Cheque Bounce (Negotiable Instruments),4384,968
+12,Civil Registration (Births & Deaths),52,8
+03,"Electricity, Municipal & Utilities",647,99999
+08,Cheque Bounce (Negotiable Instruments),1266,99999
+29,Narcotics & Drugs,579,173
+14,Narcotics & Drugs,4533,71
+02,Narcotics & Drugs,883,502
+10,Railways & Transport Regulation,186,0
+32,Civil Suits & Property (CPC),202,628
+02,Railways & Transport Regulation,281,82
+26,Motor Vehicles & Accident Claims,9095,279
+32,Motor Vehicles & Accident Claims,66,589
+24,Police & Public Order,62,0
+06,Consumer & Commercial,411,853
+25,Narcotics & Drugs,384,29
+11,Consumer & Commercial,1471,99999
+08,"Tax, Customs & Court Fees",286,99999
+30,Police & Public Order,1778,0
+25,Railways & Transport Regulation,9,0
+30,"Land, Tenancy & Revenue",91,99999
+17,Other / Unclear,252,99999
+19,Motor Vehicles & Accident Claims,3,630
+27,Police & Public Order,17,329
+31,Police & Public Order,1,354
+07,"Tax, Customs & Court Fees",100,861
+30,Labour & Industrial,20,407
+31,"Land, Tenancy & Revenue",11,154
+21,"Electricity, Municipal & Utilities",2,112
+27,Labour & Industrial,55,43
+24,"Land, Tenancy & Revenue",1,41
+13,Penal Code Offences (IPC),698195,348
+01,Criminal Procedure & Bail,112022,34
+26,Penal Code Offences (IPC),73096,156
+23,Penal Code Offences (IPC),225130,656
+05,Criminal Procedure & Bail,19298,38
+04,Civil Suits & Property (CPC),107805,582
+03,Police & Public Order,68134,0
+11,Civil Suits & Property (CPC),39188,99999
+06,Civil Suits & Property (CPC),12959,503
+13,Consumer & Commercial,38325,326
+27,Other / Unclear,816,585
+23,Consumer & Commercial,3322,99999
+16,"Land, Tenancy & Revenue",435,99999
+11,Motor Vehicles & Accident Claims,31582,407
+14,Cheque Bounce (Negotiable Instruments),50584,555
+16,Labour & Industrial,4110,617
+04,Motor Vehicles & Accident Claims,53758,533
+12,Civil Suits & Property (CPC),6423,794
+14,Family & Marriage,17568,256
+17,Labour & Industrial,16814,577
+17,"Land, Tenancy & Revenue",3836,416
+17,Police & Public Order,12655,1
+12,Motor Vehicles & Accident Claims,6167,17
+26,Consumer & Commercial,16541,82
+10,Family & Marriage,18960,399
+03,"Land, Tenancy & Revenue",907,322
+02,Family & Marriage,11566,259
+29,Family & Marriage,8057,272
+25,Family & Marriage,432,178
+10,Cheque Bounce (Negotiable Instruments),31487,99999
+02,Cheque Bounce (Negotiable Instruments),19690,569
+07,Narcotics & Drugs,150,99999
+09,Railways & Transport Regulation,12172,0
+29,Cheque Bounce (Negotiable Instruments),11468,406
+25,Cheque Bounce (Negotiable Instruments),57,22
+33,Cheque Bounce (Negotiable Instruments),3,951
+08,Railways & Transport Regulation,262,21
+30,Other / Unclear,2376,205
+07,Railways & Transport Regulation,168,13
+32,Penal Code Offences (IPC),263,376
+16,Police & Public Order,2711,59
+10,"Tax, Customs & Court Fees",7090,876
+33,Family & Marriage,6,446
+09,Narcotics & Drugs,2386,815
+06,Motor Vehicles & Accident Claims,35658,213
+02,"Tax, Customs & Court Fees",2870,619
+03,Labour & Industrial,2025,337
+30,Women & Child Protection,127,632
+08,Narcotics & Drugs,720,99999
+29,"Tax, Customs & Court Fees",1300,628
+19,Penal Code Offences (IPC),162,1096
+27,Women & Child Protection,19,289
+14,"Tax, Customs & Court Fees",16,90
+25,"Tax, Customs & Court Fees",12,0
+24,Women & Child Protection,86,24
+31,Women & Child Protection,1,505
+27,"Prohibition, Excise & Gambling",832,0
+21,"Land, Tenancy & Revenue",4,1248
+21,Police & Public Order,5,1085
+19,Consumer & Commercial,1,817
+27,"Electricity, Municipal & Utilities",1,7
+30,"Prohibition, Excise & Gambling",2,111
+32,Consumer & Commercial,2,1126
+13,Civil Registration (Births & Deaths),1,99999
+08,Penal Code Offences (IPC),254223,94756
+09,Penal Code Offences (IPC),154688,778
+07,Penal Code Offences (IPC),82732,352
+30,Criminal Procedure & Bail,3846,16
+24,Criminal Procedure & Bail,1539,2
+31,Criminal Procedure & Bail,335,13
+14,Motor Vehicles & Accident Claims,170865,66
+10,Motor Vehicles & Accident Claims,90256,341
+10,Civil Suits & Property (CPC),107297,630
+02,Civil Suits & Property (CPC),90361,580
+14,Civil Suits & Property (CPC),111178,527
+13,Railways & Transport Regulation,11526,16
+05,Other / Unclear,59,296
+01,"Electricity, Municipal & Utilities",19585,540
+22,Labour & Industrial,846,78
+09,Consumer & Commercial,12115,106
+15,Police & Public Order,2438,280
+29,Civil Suits & Property (CPC),43994,950
+22,"Land, Tenancy & Revenue",3543,488
+25,Civil Suits & Property (CPC),4150,104
+11,Family & Marriage,1435,447
+01,Other / Unclear,5386,34
+01,Women & Child Protection,24253,744
+27,Criminal Procedure & Bail,3332,48
+04,Family & Marriage,19132,285
+06,Family & Marriage,2981,312
+12,Family & Marriage,688,573
+29,Motor Vehicles & Accident Claims,10551,651
+15,Labour & Industrial,2820,591
+04,Cheque Bounce (Negotiable Instruments),38919,783
+01,"Prohibition, Excise & Gambling",104037,666
+22,Police & Public Order,1846,262
+05,Women & Child Protection,1884,517
+15,"Land, Tenancy & Revenue",255,644
+02,Motor Vehicles & Accident Claims,9185,627
+05,"Prohibition, Excise & Gambling",765,416
+06,"Tax, Customs & Court Fees",205,714
+04,"Tax, Customs & Court Fees",44,951
+11,Cheque Bounce (Negotiable Instruments),7775,99999
+06,Cheque Bounce (Negotiable Instruments),4841,758
+13,Narcotics & Drugs,10146,113
+12,Cheque Bounce (Negotiable Instruments),1119,99999
+26,Narcotics & Drugs,324,12943
+23,Narcotics & Drugs,814,99999
+23,Railways & Transport Regulation,332,282
+25,Motor Vehicles & Accident Claims,1424,0
+32,Railways & Transport Regulation,5,155
+20,Police & Public Order,12,776
+08,Consumer & Commercial,1636,99999
+19,Narcotics & Drugs,105,99999
+32,Narcotics & Drugs,3,581
+07,Consumer & Commercial,398,424
+20,Labour & Industrial,15,99999
+20,"Land, Tenancy & Revenue",529,99999
+11,"Tax, Customs & Court Fees",11,99999
+09,Civil Registration (Births & Deaths),3,248
+05,"Electricity, Municipal & Utilities",48,656
+18,Police & Public Order,99,99999
+12,"Tax, Customs & Court Fees",7,99999
+33,Civil Suits & Property (CPC),16,638
+26,Railways & Transport Regulation,4,244
+33,Motor Vehicles & Accident Claims,2,522
+18,"Land, Tenancy & Revenue",3,221
+08,Civil Registration (Births & Deaths),1,421
+07,Criminal Procedure & Bail,8912,111
+09,Criminal Procedure & Bail,61703,55
+08,Criminal Procedure & Bail,37934,38
+24,Penal Code Offences (IPC),891,87
+30,Penal Code Offences (IPC),2173,529
+27,Penal Code Offences (IPC),3984,233
+31,Penal Code Offences (IPC),283,242
+03,Civil Suits & Property (CPC),90289,746
+03,Motor Vehicles & Accident Claims,93142,0
+13,Women & Child Protection,19522,824
+16,Civil Suits & Property (CPC),51116,79962
+13,Other / Unclear,48877,317
+21,Civil Suits & Property (CPC),548,343
+13,"Prohibition, Excise & Gambling",63463,87
+22,Family & Marriage,22318,214
+13,"Electricity, Municipal & Utilities",55597,461
+04,Police & Public Order,89419,221
+01,Narcotics & Drugs,16259,522
+15,"Tax, Customs & Court Fees",5,1014
+22,"Tax, Customs & Court Fees",58,90
+11,"Land, Tenancy & Revenue",1203,99999
+20,Family & Marriage,407,278
+17,Civil Suits & Property (CPC),78672,523
+17,Motor Vehicles & Accident Claims,65144,0
+23,"Electricity, Municipal & Utilities",35935,785
+15,Cheque Bounce (Negotiable Instruments),8297,99999
+26,"Electricity, Municipal & Utilities",9047,697
+26,Other / Unclear,6198,414
+04,"Land, Tenancy & Revenue",5424,551
+23,Women & Child Protection,8055,833
+19,Women & Child Protection,70,992
+15,Family & Marriage,3168,218
+18,Family & Marriage,2829,234
+06,Labour & Industrial,268,262
+23,Other / Unclear,138,99999
+26,"Prohibition, Excise & Gambling",1412,154
+04,Labour & Industrial,2734,132
+26,Women & Child Protection,5933,639
+11,Labour & Industrial,602,8034
+05,Railways & Transport Regulation,97,0
+23,"Prohibition, Excise & Gambling",88073,0
+11,Police & Public Order,756,727
+24,Consumer & Commercial,9,70
+12,Labour & Industrial,9,515
+18,Cheque Bounce (Negotiable Instruments),8643,39187
+22,Cheque Bounce (Negotiable Instruments),53817,471
+20,Cheque Bounce (Negotiable Instruments),340,744
+30,Consumer & Commercial,457,99999
+01,Railways & Transport Regulation,18483,0
+27,Consumer & Commercial,2070,31
+06,Police & Public Order,282,758
+05,Narcotics & Drugs,946,888
+16,Motor Vehicles & Accident Claims,13510,381
+21,Motor Vehicles & Accident Claims,185,261
+06,"Land, Tenancy & Revenue",219,99999
+12,Police & Public Order,129,99999
+32,"Prohibition, Excise & Gambling",5,52
+18,"Tax, Customs & Court Fees",105,66
+30,Civil Registration (Births & Deaths),2,50
+12,"Land, Tenancy & Revenue",13,99999
+31,Civil Registration (Births & Deaths),3,465
+19,Other / Unclear,2,99999
+20,"Tax, Customs & Court Fees",1,327
+14,Criminal Procedure & Bail,51207,170
+03,Penal Code Offences (IPC),141770,252
+10,Criminal Procedure & Bail,48078,30
+16,Penal Code Offences (IPC),83323,1141
+29,Criminal Procedure & Bail,19396,269
+02,Criminal Procedure & Bail,27402,243
+25,Criminal Procedure & Bail,2881,11
+21,Penal Code Offences (IPC),1071,359
+17,Penal Code Offences (IPC),109378,318
+03,Civil Registration (Births & Deaths),52287,28
+13,Labour & Industrial,9170,27
+04,"Prohibition, Excise & Gambling",55046,190
+03,Consumer & Commercial,1987,346
+23,"Land, Tenancy & Revenue",2652,99999
+13,Police & Public Order,92861,62
+27,Civil Suits & Property (CPC),5618,373
+22,Narcotics & Drugs,20396,114
+31,Civil Suits & Property (CPC),306,61
+24,Civil Suits & Property (CPC),1048,40
+13,"Land, Tenancy & Revenue",4533,718
+17,Civil Registration (Births & Deaths),17939,96
+17,Consumer & Commercial,4826,460
+12,Other / Unclear,1171,99999
+11,Other / Unclear,448,99999
+30,Civil Suits & Property (CPC),4343,535
+26,"Land, Tenancy & Revenue",4778,273
+01,Family & Marriage,48493,324
+11,"Electricity, Municipal & Utilities",406,78011
+26,Police & Public Order,543,807
+26,Labour & Industrial,7871,560
+05,Family & Marriage,2584,263
+06,Other / Unclear,399,388
+23,Labour & Industrial,335,180
+04,Other / Unclear,2900,85
+11,Women & Child Protection,2118,99999
+04,Women & Child Protection,4987,460
+06,Women & Child Protection,2980,399
+16,Consumer & Commercial,5390,907
+21,Civil Registration (Births & Deaths),667,68
+12,Women & Child Protection,306,99999
+01,"Tax, Customs & Court Fees",120,284
+01,Cheque Bounce (Negotiable Instruments),102002,99999
+30,Motor Vehicles & Accident Claims,4906,52
+23,Police & Public Order,17437,46
+06,"Prohibition, Excise & Gambling",9049,134
+06,"Electricity, Municipal & Utilities",64,462
+15,Railways & Transport Regulation,1560,0
+05,Cheque Bounce (Negotiable Instruments),9125,99999
+18,Railways & Transport Regulation,17333,0
+22,Railways & Transport Regulation,2800,0
+27,Motor Vehicles & Accident Claims,1182,269
+24,Motor Vehicles & Accident Claims,119,122
+31,Motor Vehicles & Accident Claims,79,0
+21,Consumer & Commercial,134,99999
+20,Narcotics & Drugs,73,774
+18,Narcotics & Drugs,45,569
+05,"Tax, Customs & Court Fees",13,523
+11,"Prohibition, Excise & Gambling",17549,99999
+20,Railways & Transport Regulation,3,885
+15,Narcotics & Drugs,462,99999
+32,Labour & Industrial,11,686
+12,"Electricity, Municipal & Utilities",64,99999
+12,"Prohibition, Excise & Gambling",153,99999
+19,"Land, Tenancy & Revenue",4,554
+16,Civil Registration (Births & Deaths),3,682
+19,Police & Public Order,3,509
+04,"Electricity, Municipal & Utilities",7,777
+33,Criminal Procedure & Bail,13,625
+19,Labour & Industrial,1,120
